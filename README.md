@@ -8,7 +8,7 @@ Soy desarrollador Full Stack y diseñador UX/UI en Bogotá, Colombia. Diseño y 
 
 | Proyecto | Qué es | Tecnologías | Enlaces |
 |---|---|---|---|
-| **CRM multi-tenant** | Un solo sistema para varias empresas, con los datos de cada una separados | Angular, TypeScript, Fastify, PostgreSQL | [Repositorio](https://github.com/AlvaroAlfonso/tenant_practicas) |
+| **CRM multi-tenant** | Sistema para varias empresas, con los datos de cada una separados. Prácticas en Active Process | Angular, TypeScript, Fastify, PostgreSQL | [Repositorio](https://github.com/AlvaroAlfonso/tenant_practicas) |
 | **PSP-AES** | Sitio corporativo del sector educativo | WordPress, Elementor | [Sitio](https://psp-aes.com/) |
 | **Urban & Shop** | E-commerce académico con pago en modo de pruebas | HTML, CSS, JavaScript, API de Mercado Pago | [Demo](https://proyect-urbanshop.netlify.app/) |
 | **MindBridge** | Agente de IA para una primera orientación emocional | JavaScript, API de Gemini | [Demo](https://proyect-mindbringe.netlify.app/) |
@@ -21,7 +21,7 @@ Hay más casos por especialidad: [Full Stack](https://alvaroalfonso.github.io/ru
 
 - **Frontend:** JavaScript, TypeScript, Angular, React, HTML5, CSS3, Tailwind CSS
 - **Backend y datos:** Node.js, Express, Fastify, Python, PostgreSQL, MySQL
-- **Arquitectura:** hexagonal, microservicios, multi-tenant, MVC
+- **Arquitectura:** hexagonal, modular, multi-tenant, MVC
 - **UX/UI y calidad:** Figma, pruebas de usabilidad, heurísticas de Nielsen, ISO/IEC 25010
 - **Low-code e IA:** WordPress, Webflow, FlutterFlow, Open Journal Systems (OJS), n8n, API de Gemini
 - **Herramientas:** Docker, Git, Scrum, Kanban
