@@ -3,675 +3,640 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Álvaro Alfonso | Full Stack y UX/UI · Calidad ISO y Arquitectura Escalable</title>
+    <meta name="description" content="Álvaro Alfonso, desarrollador Full Stack y diseñador UX/UI en Bogotá. Aplicaciones web y móviles, e-commerce y software a la medida con calidad ISO y arquitectura escalable.">
+    <meta name="author" content="Álvaro Andrés Alfonso Rodríguez">
+    <meta name="theme-color" content="#0F1115">
+    <link rel="canonical" href="https://alvaroalfonso.github.io/">
+
+    <!-- Vista previa al compartir el enlace -->
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:url" content="https://alvaroalfonso.github.io/">
+    <meta property="og:title" content="Álvaro Alfonso | Full Stack y UX/UI">
+    <meta property="og:description" content="Aplicaciones web y móviles, e-commerce y software a la medida con calidad ISO y arquitectura escalable.">
+    <meta property="og:image" content="https://alvaroalfonso.github.io/images/perfil_image.png">
+
+    <!-- Datos estructurados para buscadores, ATS y agentes de IA -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://alvaroalfonso.github.io/",
+        "name": "Portafolio de Álvaro Alfonso",
+        "inLanguage": "es",
+        "mainEntity": {
+            "@type": "Person",
+            "@id": "https://alvaroalfonso.github.io/#persona",
+            "name": "Álvaro Andrés Alfonso Rodríguez",
+            "alternateName": ["Álvaro Alfonso", "@AlvaroAlfonso3"],
+            "jobTitle": "Desarrollador Full Stack y Diseñador UX/UI",
+            "description": "Estudiante de 6.º semestre de Ingeniería de Software en Uniempresarial y de 7.º semestre de la Licenciatura en Tecnologías de la Información en Florida Global University. Desarrolla aplicaciones web y móviles, e-commerce y software a la medida.",
+            "url": "https://alvaroalfonso.github.io/",
+            "image": "https://alvaroalfonso.github.io/images/perfil_image.png",
+            "email": "mailto:alvaroalfonsodev@gmail.com",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Bogotá",
+                "addressCountry": "CO"
+            },
+            "affiliation": [
+                {
+                    "@type": "CollegeOrUniversity",
+                    "name": "Uniempresarial, Fundación Universitaria Empresarial de la Cámara de Comercio de Bogotá"
+                },
+                {
+                    "@type": "CollegeOrUniversity",
+                    "name": "Florida Global University"
+                }
+            ],
+            "knowsLanguage": [
+                { "@type": "Language", "name": "Español (nativo)", "alternateName": "es" },
+                { "@type": "Language", "name": "Inglés (B2)", "alternateName": "en" }
+            ],
+            "knowsAbout": [
+                "Desarrollo Full Stack", "Diseño UX/UI", "JavaScript", "TypeScript", "Angular", "React",
+                "Node.js", "Express", "Fastify", "Python", "MySQL", "PostgreSQL", "API REST", "Docker", "Tailwind CSS", "n8n",
+                "Arquitectura hexagonal", "Microservicios", "MVC", "Figma", "Webflow", "WordPress", "FlutterFlow",
+                "Heurísticas de usabilidad de Jakob Nielsen", "ISO/IEC 25010", "ISO 9001", "ISO/IEC 20000-1"
+            ],
+            "sameAs": [
+                "https://www.linkedin.com/in/alvaroalfonso3/",
+                "https://github.com/AlvaroAlfonso",
+                "https://platzi.com/p/AlvaroAlfonso3/"
+            ]
+        }
+    }
+    </script>
+
+    <!-- Avisa al CSS que hay JavaScript: sin él, nada queda oculto -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400..800&family=Righteous&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <title>Portafolio Alvaro Alfonso</title>
     <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-    <!-- MENU ENCABEZADO-->
-    <div class="contenedor-header">
-        <header>
-            <div class="logo">
-                <a href="/index.html">@AlvaroAlfonso3</a>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <!-- ENCABEZADO -->
+    <header class="cabecera" id="cabecera">
+        <div class="cabecera__fila contenedor">
+            <a class="cabecera__marca" href="#inicio">@AlvaroAlfonso3</a>
+
+            <nav class="menu" id="menu" aria-label="Navegación principal">
+                <ul class="menu__lista">
+                    <li><a href="#sobremi">Sobre mí</a></li>
+                    <li><a href="#curriculum">Experiencia</a></li>
+                    <li><a href="#skills">Stack</a></li>
+                    <li><a href="#portafolio">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <a class="boton boton--secundario boton--compacto" href="/documentos/CV-Alvaro-Alfonso.pdf" download>Descargar CV</a>
+            </nav>
+
+            <button class="menu-boton" id="menuBoton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="contenido">
+    <!-- INICIO -->
+    <section id="inicio" class="hero" aria-labelledby="hero-nombre">
+        <picture class="hero__fondo">
+            <source media="(max-width: 760px)" srcset="/images/hero-profesional-movil.webp">
+            <img src="/images/hero-profesional.webp" alt="" width="1247" height="832" fetchpriority="high">
+        </picture>
+
+        <div class="hero__fila contenedor">
+            <div class="hero__texto">
+                <p class="hero__estado entrada">Disponible para oportunidades Full Stack y UX/UI</p>
+                <h1 class="hero__nombre entrada" id="hero-nombre">Álvaro Andrés Alfonso Rodríguez</h1>
+                <p class="hero__rol entrada">Desarrollador Full Stack y diseñador UX/UI <strong>Calidad ISO &amp; arquitectura escalable</strong></p>
+                <p class="hero__resumen entrada">Diseño y desarrollo aplicaciones web y móviles, plataformas e-commerce y software a la medida, desde el prototipo en Figma hasta la base de datos. Aplico arquitectura hexagonal y microservicios, y evalúo la calidad con ISO/IEC 25010 y las heurísticas de Nielsen.</p>
+
+                <div class="hero__acciones entrada">
+                    <a class="boton boton--principal" href="#portafolio">Ver proyectos</a>
+                    <a class="boton boton--secundario" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ20nWgpVVpgpSfGHclygLggbTnAOsP0XhSrzp8dAimkn42NNTggeEUD0H_AV8W-cDQNy4P1tf1C?gv=true" target="_blank" rel="noopener" data-agenda>Agendar reunión</a>
+                    <a class="boton boton--secundario" href="/documentos/CV-Alvaro-Alfonso.pdf" download>Descargar CV</a>
+                </div>
+
+                <ul class="redes entrada" aria-label="Contacto y perfiles">
+                    <li><a href="mailto:alvaroalfonsodev@gmail.com?subject=Vimos%20tu%20portafolio%20web%20y%20nos%20gustar%C3%ADa%20contactarte" aria-label="Enviar correo a Álvaro Alfonso" title="Enviar correo"><i class="fa-solid fa-envelope-circle-check" aria-hidden="true"></i></a></li>
+                    <li><a href="https://www.linkedin.com/in/alvaroalfonso3/" target="_blank" rel="me noopener" aria-label="LinkedIn de Álvaro Alfonso" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+                    <li><a href="https://github.com/AlvaroAlfonso" target="_blank" rel="me noopener" aria-label="GitHub de Álvaro Alfonso" title="GitHub"><i class="fa-brands fa-github-alt" aria-hidden="true"></i></a></li>
+                    <li><a href="https://platzi.com/p/AlvaroAlfonso3/" target="_blank" rel="me noopener" aria-label="Perfil de Álvaro Alfonso en Platzi" title="Platzi"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></a></li>
+                </ul>
+
+                <p class="hero__datos entrada">Bogotá, Colombia <span aria-hidden="true">/</span> Español nativo <span aria-hidden="true">/</span> Inglés B2</p>
             </div>
-            <nav id="nav" >
+
+            <img class="hero__foto entrada" src="/images/perfil-alvaro-alfonso.webp" alt="Álvaro Alfonso, desarrollador Full Stack y diseñador UX/UI" width="428" height="428">
+        </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobremi" class="seccion seccion--alterna" aria-labelledby="sobremi-titulo">
+        <div class="contenedor sobre">
+            <div class="sobre__texto revelar">
+                <p class="etiqueta">Sobre mí</p>
+                <h2 class="titulo" id="sobremi-titulo">Entiendo el negocio, diseño la experiencia y construyo el software</h2>
+
+                <p>Soy desarrollador Full Stack y diseñador UX/UI. He trabajado en los dos lados del producto: <strong>landing pages orientadas a conversión</strong>, <strong>aplicaciones móviles</strong>, <strong>productos a la medida</strong> y el <strong>backend de una plataforma multi-tenant</strong> con arquitectura hexagonal, microservicios y base de datos relacional. Todos son proyectos entregados.</p>
+                <p>La calidad de un producto se define antes de programar. Evalúo productos digitales con <strong>ISO/IEC 25010</strong> y las heurísticas de Nielsen, y en mi última experiencia apoyé procesos de consultoría alineados a <strong>ISO 9001</strong> e <strong>ISO/IEC 20000-1</strong>.</p>
+                <p>Curso dos carreras en paralelo, una en Colombia y otra en Estados Unidos, mientras trabajo en proyectos reales.</p>
+
+                <a class="boton boton--secundario" href="/documentos/Carta-Alvaro-Alfonso.pdf" target="_blank" rel="noopener">Carta de presentación</a>
+            </div>
+
+            <aside class="tarjeta ficha revelar" aria-labelledby="ficha-titulo">
+                <h3 class="ficha__titulo" id="ficha-titulo">Información y formación</h3>
+                <dl class="ficha__datos">
+                    <div>
+                        <dt>Ingeniería de Software</dt>
+                        <dd>Uniempresarial <span>6.º semestre</span></dd>
+                    </div>
+                    <div>
+                        <dt>Licenciatura en Tecnologías de la Información</dt>
+                        <dd>Florida Global University <span>7.º semestre</span></dd>
+                        <dd>Especialización en Desarrollo de Sistemas de Software</dd>
+                    </div>
+                    <div>
+                        <dt>Formación complementaria</dt>
+                        <dd>Bootcamp Full Stack, Talento Tech</dd>
+                        <dd>Análisis de datos con Python, SENA</dd>
+                        <dd>UX/UI y usabilidad aplicada</dd>
+                    </div>
+                    <div>
+                        <dt>Idiomas</dt>
+                        <dd>Español nativo, inglés B2</dd>
+                    </div>
+                    <div>
+                        <dt>Ubicación</dt>
+                        <dd>Bogotá, Colombia</dd>
+                    </div>
+                    <div>
+                        <dt>Contacto</dt>
+                        <dd><a href="mailto:alvaroalfonsodev@gmail.com">alvaroalfonsodev@gmail.com</a></dd>
+                    </div>
+                </dl>
+            </aside>
+        </div>
+    </section>
+    <!-- EXPERIENCIA -->
+    <section id="curriculum" class="seccion" aria-labelledby="experiencia-titulo">
+        <div class="contenedor">
+            <div class="revelar">
+                <p class="etiqueta">Experiencia</p>
+                <h2 class="titulo experiencia__titulo" id="experiencia-titulo">Del desarrollo web y backend al apoyo en consultoría de calidad</h2>
+            </div>
+
+            <ol class="linea-tiempo" id="lineaTiempo">
+                <li class="hito revelar">
+                    <article class="tarjeta puesto">
+                        <header class="puesto__cabecera">
+                            <div>
+                                <h3 class="puesto__cargo">Desarrollo Web / WordPress</h3>
+                                <p class="puesto__empresa">Bisa Corporation <span>Freelance</span></p>
+                            </div>
+                            <p class="puesto__fecha"><time datetime="2026-09">Sep 2026</time> – <time datetime="2026-12">Dic 2026</time></p>
+                        </header>
+                        <ul class="puesto__logros">
+                            <li>Migré el sitio web corporativo de SharePoint a WordPress.</li>
+                            <li>Evalué cinco herramientas de gestión de proyectos: aprendí a usarlas, preparé pruebas y ejemplos, y presenté los resultados a la empresa cliente para apoyar su decisión.</li>
+                            <li>Extraje datos operativos a Excel y los comparé con la documentación entregada para validar que coincidieran.</li>
+                            <li>Apoyé la gestión de consultoría con lineamientos ISO 9001, ISO/IEC 20000-1 e ISO/IEC 25010: cumplimiento de tiempos, estandarización y pruebas.</li>
+                        </ul>
+                        <ul class="tecnologias" aria-label="Tecnologías y normas">
+                            <li>WordPress</li>
+                            <li>SharePoint</li>
+                            <li>Excel</li>
+                            <li>ISO 9001</li>
+                            <li>ISO/IEC 20000-1</li>
+                            <li>ISO/IEC 25010</li>
+                        </ul>
+                    </article>
+                </li>
+
+                <li class="hito hito--actual revelar">
+                    <article class="tarjeta puesto">
+                        <header class="puesto__cabecera">
+                            <div>
+                                <h3 class="puesto__cargo">Desarrollo web y soporte técnico</h3>
+                                <p class="puesto__empresa">Florida Global University <span>Beca trabajo, remoto</span></p>
+                            </div>
+                            <p class="puesto__fecha"><time datetime="2024-09">Sep 2024</time> – Actualidad</p>
+                        </header>
+                        <ul class="puesto__logros">
+                            <li>Desarrollo y mantengo plataformas web institucionales en WordPress.</li>
+                            <li>Diseño landing pages y prototipos accesibles, con pruebas de usabilidad y heurísticas de Nielsen.</li>
+                        </ul>
+                        <ul class="tecnologias" aria-label="Tecnologías y normas">
+                            <li>WordPress</li>
+                            <li>Figma</li>
+                            <li>Usabilidad</li>
+                        </ul>
+                    </article>
+                </li>
+
+                <li class="hito revelar">
+                    <article class="tarjeta puesto">
+                        <header class="puesto__cabecera">
+                            <div>
+                                <h3 class="puesto__cargo">Desarrollo y diseño web</h3>
+                                <p class="puesto__empresa">B&amp;A CI SAS <span>Prácticas empresariales</span></p>
+                            </div>
+                            <p class="puesto__fecha"><time datetime="2024-06">Jun 2024</time> – <time datetime="2024-12">Dic 2024</time></p>
+                        </header>
+                        <ul class="puesto__logros">
+                            <li>Diseñé y desarrollé landing pages en Webflow orientadas a conversión y alineadas con la estrategia del negocio.</li>
+                            <li>Optimicé la maquetación y la arquitectura funcional con principios UX/UI.</li>
+                        </ul>
+                        <ul class="tecnologias" aria-label="Tecnologías y normas">
+                            <li>Webflow</li>
+                            <li>UX/UI</li>
+                        </ul>
+                    </article>
+                </li>
+
+                <li class="hito revelar">
+                    <article class="tarjeta puesto">
+                        <header class="puesto__cabecera">
+                            <div>
+                                <h3 class="puesto__cargo">Backend y arquitectura de bases de datos</h3>
+                                <p class="puesto__empresa">Active Process <span>Prácticas empresariales</span></p>
+                            </div>
+                            <p class="puesto__fecha"><time datetime="2024-04">Abr 2024</time> – <time datetime="2024-07">Jul 2024</time></p>
+                        </header>
+                        <ul class="puesto__logros">
+                            <li>Diseñé e implementé desde cero la base de datos relacional de una plataforma multi-tenant.</li>
+                            <li>Desarrollé el backend completo de un tenant con arquitectura hexagonal.</li>
+                            <li>Estructuré los microservicios y dejé el sistema listo para integración y despliegue.</li>
+                        </ul>
+                        <ul class="tecnologias" aria-label="Tecnologías y normas">
+                            <li>Arquitectura hexagonal</li>
+                            <li>Microservicios</li>
+                            <li>Multi-tenant</li>
+                        </ul>
+                    </article>
+                </li>
+
+                <li class="hito revelar">
+                    <article class="tarjeta puesto">
+                        <header class="puesto__cabecera">
+                            <div>
+                                <h3 class="puesto__cargo">Desarrollador Full Stack y diseñador UX/UI</h3>
+                                <p class="puesto__empresa">DreamTech <span>Freelance</span></p>
+                            </div>
+                            <p class="puesto__fecha"><time datetime="2021-04">Abr 2021</time> – <time datetime="2024-02">Feb 2024</time></p>
+                        </header>
+                        <ul class="puesto__logros">
+                            <li>Construí sitios web y e-commerce de principio a fin, orientados a usabilidad y SEO.</li>
+                            <li>Diseñé y validé prototipos en Figma.</li>
+                            <li>Desarrollé aplicaciones móviles en FlutterFlow, con base de datos y publicación en Google Play.</li>
+                        </ul>
+                        <ul class="tecnologias" aria-label="Tecnologías y normas">
+                            <li>FlutterFlow</li>
+                            <li>Figma</li>
+                            <li>E-commerce</li>
+                            <li>SEO</li>
+                        </ul>
+                    </article>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- STACK TÉCNICO -->
+    <section id="skills" class="seccion seccion--alterna" aria-labelledby="stack-titulo">
+        <div class="contenedor">
+            <div class="revelar">
+                <p class="etiqueta">Stack técnico</p>
+                <h2 class="titulo stack__encabezado" id="stack-titulo">Tecnología y arquitectura para construir, medir y mantener software</h2>
+            </div>
+
+            <div class="stack">
+                <article class="tarjeta stack__columna revelar">
+                    <h3 class="stack__titulo">Frontend &amp; Calidad UX</h3>
+                    <dl class="stack__grupos">
+                        <div>
+                            <dt>Lenguajes y frameworks</dt>
+                            <dd>JavaScript (ES6+), TypeScript, Angular, React</dd>
+                        </div>
+                        <div>
+                            <dt>Maquetación</dt>
+                            <dd>HTML5, CSS3 (Flexbox y Grid), Tailwind CSS, diseño responsivo</dd>
+                        </div>
+                        <div>
+                            <dt>UX/UI</dt>
+                            <dd>Figma, wireframes, prototipos de alta fidelidad, pruebas de usabilidad</dd>
+                        </div>
+                        <div>
+                            <dt>Calidad</dt>
+                            <dd>ISO/IEC 25010, heurísticas de Nielsen</dd>
+                        </div>
+                    </dl>
+                    <p class="stack__aplicado"><span>Aplicado en</span> Florida Global University, B&amp;A CI SAS y DreamTech</p>
+                </article>
+
+                <article class="tarjeta stack__columna revelar">
+                    <h3 class="stack__titulo">Backend, Datos &amp; Arquitectura</h3>
+                    <dl class="stack__grupos">
+                        <div>
+                            <dt>Servidor y APIs</dt>
+                            <dd>Node.js, Express, Fastify, Python, API REST</dd>
+                        </div>
+                        <div>
+                            <dt>Bases de datos</dt>
+                            <dd>PostgreSQL, MySQL, modelado relacional</dd>
+                        </div>
+                        <div>
+                            <dt>Arquitectura</dt>
+                            <dd>Hexagonal, microservicios, multi-tenant, MVC, orientada a eventos</dd>
+                        </div>
+                        <div>
+                            <dt>Entorno y equipo</dt>
+                            <dd>Docker, Git, GitHub, Scrum, Kanban</dd>
+                        </div>
+                    </dl>
+                    <p class="stack__aplicado"><span>Aplicado en</span> Active Process</p>
+                </article>
+
+                <article class="tarjeta stack__columna revelar">
+                    <h3 class="stack__titulo">Low-Code, Datos &amp; IA</h3>
+                    <dl class="stack__grupos">
+                        <div>
+                            <dt>Plataformas</dt>
+                            <dd>WordPress, Webflow, FlutterFlow</dd>
+                        </div>
+                        <div>
+                            <dt>IA y automatización</dt>
+                            <dd>Agente de IA en MindBridge, automatizaciones con n8n, Claude y Gemini como apoyo para programar</dd>
+                        </div>
+                        <div>
+                            <dt>Datos</dt>
+                            <dd>Análisis exploratorio con Python, Excel</dd>
+                        </div>
+                        <div>
+                            <dt>Gestión y servicio</dt>
+                            <dd>ISO 9001, ISO/IEC 20000-1</dd>
+                        </div>
+                    </dl>
+                    <p class="stack__aplicado"><span>Aplicado en</span> Bisa Corporation, Florida Global University y DreamTech</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="portafolio" class="seccion" aria-labelledby="proyectos-titulo">
+        <div class="contenedor">
+            <div class="revelar">
+                <p class="etiqueta">Proyectos</p>
+                <h2 class="titulo proyectos__encabezado" id="proyectos-titulo">Casos reales: el problema, la decisión técnica y el resultado</h2>
+            </div>
+
+            <div class="proyectos">
+                <article class="tarjeta proyecto proyecto--destacado revelar">
+                    <figure class="diagrama" aria-labelledby="diagrama-pie">
+                        <div class="diagrama__nodo">
+                            <strong>Angular</strong>
+                            <span>Acceso, clientes y panel</span>
+                        </div>
+                        <p class="diagrama__paso">Token JWT</p>
+                        <div class="diagrama__nodo diagrama__nodo--central">
+                            <strong>API Fastify</strong>
+                            <span>Dominio, aplicación e infraestructura</span>
+                            <ul>
+                                <li>auth</li><li>tenant</li><li>customer</li><li>deal</li><li>activity</li><li>task</li><li>dashboard</li>
+                            </ul>
+                        </div>
+                        <p class="diagrama__paso">WHERE tenant_id = $1</p>
+                        <div class="diagrama__nodo">
+                            <strong>PostgreSQL</strong>
+                            <div class="diagrama__empresas"><span>Empresa A</span><span>Empresa B</span><span>Empresa C</span></div>
+                        </div>
+                        <figcaption id="diagrama-pie">Arquitectura del CRM: una sola aplicación, datos aislados por empresa.</figcaption>
+                    </figure>
+                    <div class="proyecto__cuerpo">
+                        <p class="proyecto__tipo">Proyecto propio, Full Stack</p>
+                        <h3 class="proyecto__titulo">CRM multi-tenant</h3>
+                        <dl class="proyecto__caso">
+                            <div><dt>Problema</dt><dd>Varias empresas deben usar el mismo sistema sin ver los datos de las demás.</dd></div>
+                            <div><dt>Solución</dt><dd>API con arquitectura hexagonal y acceso con JWT, donde cada consulta de negocio se filtra por empresa. Incluye clientes, negocios, tareas y panel de métricas.</dd></div>
+                        </dl>
+                        <ul class="tecnologias" aria-label="Tecnologías y normas">
+                            <li>Angular</li>
+                            <li>TypeScript</li>
+                            <li>Fastify</li>
+                            <li>PostgreSQL</li>
+                            <li>Tailwind CSS</li>
+                        </ul>
+                        <p class="proyecto__enlaces">
+                            <a href="https://github.com/AlvaroAlfonso/tenant_practicas" target="_blank" rel="noopener" aria-label="Repositorio de CRM multi-tenant">Repositorio</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="tarjeta proyecto revelar">
+                    <img class="proyecto__imagen" src="/images/proyectos/urban-shop.webp" alt="Página de inicio de Urban &amp; Shop, tienda de moda reciclable" width="1040" height="650" loading="lazy">
+                    <div class="proyecto__cuerpo">
+                        <p class="proyecto__tipo">Académico, e-commerce</p>
+                        <h3 class="proyecto__titulo">Urban &amp; Shop</h3>
+                        <dl class="proyecto__caso">
+                            <div><dt>Problema</dt><dd>Una marca de moda reciclable necesitaba mostrar su catálogo y validar la compra en línea.</dd></div>
+                            <div><dt>Solución</dt><dd>E-commerce frontend con carrito y prototipo de pasarela de Mercado Pago en modo de pruebas.</dd></div>
+                        </dl>
+                        <ul class="tecnologias" aria-label="Tecnologías y normas">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>API de Mercado Pago</li>
+                        </ul>
+                        <p class="proyecto__enlaces">
+                            <a href="https://proyect-urbanshop.netlify.app/" target="_blank" rel="noopener" aria-label="Demo de Urban &amp; Shop">Demo</a>
+                            <a href="https://github.com/AlvaroAlfonso/URBAN-SHOP/tree/project" target="_blank" rel="noopener" aria-label="Repositorio de Urban &amp; Shop">Repositorio</a>
+                            <a href="https://www.figma.com/proto/ODg5IOUgKJYOEpJsZ7jslb/proyectoUni-paula-Copy?node-id=0-1&amp;p=f&amp;t=0mkqiGTjoLYBSxuh-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=1%3A2" target="_blank" rel="noopener" aria-label="Figma de Urban &amp; Shop">Figma</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="tarjeta proyecto revelar">
+                    <img class="proyecto__imagen" src="/images/proyectos/mindbridge.webp" alt="Página de inicio de MindBridge, servicio de bienestar emocional" width="1040" height="650" loading="lazy">
+                    <div class="proyecto__cuerpo">
+                        <p class="proyecto__tipo">Aplicación web con IA</p>
+                        <h3 class="proyecto__titulo">MindBridge</h3>
+                        <dl class="proyecto__caso">
+                            <div><dt>Problema</dt><dd>Dar una primera orientación emocional accesible desde cualquier navegador.</dd></div>
+                            <div><dt>Solución</dt><dd>Agente conversacional con Gemini que responde en tiempo real, sin reemplazar a un profesional.</dd></div>
+                        </dl>
+                        <ul class="tecnologias" aria-label="Tecnologías y normas">
+                            <li>JavaScript</li>
+                            <li>API de Gemini</li>
+                            <li>UX/UI</li>
+                        </ul>
+                        <p class="proyecto__enlaces">
+                            <a href="https://proyect-mindbringe.netlify.app/" target="_blank" rel="noopener" aria-label="Demo de MindBridge">Demo</a>
+                            <a href="https://github.com/AlvaroAlfonso/Proyect-mindBridge_native/tree/main" target="_blank" rel="noopener" aria-label="Repositorio de MindBridge">Repositorio</a>
+                            <a href="https://www.figma.com/proto/9NKnhY0pG5KMFrXkQU3IAb/--?node-id=31-49&amp;starting-point-node-id=31%3A49" target="_blank" rel="noopener" aria-label="Figma de MindBridge">Figma</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="tarjeta proyecto revelar">
+                    <img class="proyecto__imagen" src="/images/proyectos/auditoria-claro.webp" alt="Fragmento del informe de usabilidad del sitio web de Claro Colombia" width="533" height="300" loading="lazy">
+                    <div class="proyecto__cuerpo">
+                        <p class="proyecto__tipo">Académico, evaluación de usabilidad</p>
+                        <h3 class="proyecto__titulo">Auditoría UX y calidad de Claro</h3>
+                        <dl class="proyecto__caso">
+                            <div><dt>Problema</dt><dd>Detectar fricciones de uso y accesibilidad en un portal de consulta masiva.</dd></div>
+                            <div><dt>Solución</dt><dd>Evaluación con las 10 heurísticas de Nielsen, ISO/IEC 25010 y la herramienta WAVE, con hallazgos y recomendaciones.</dd></div>
+                        </dl>
+                        <ul class="tecnologias" aria-label="Tecnologías y normas">
+                            <li>ISO/IEC 25010</li>
+                            <li>Heurísticas de Nielsen</li>
+                            <li>WAVE</li>
+                        </ul>
+                        <p class="proyecto__enlaces">
+                            <a href="https://docs.google.com/document/d/1selpt3oZhjb-WzqtYML5k7cuNEuYHp4rMZRU-AV9-jI/edit?usp=sharing" target="_blank" rel="noopener" aria-label="Informe de Auditoría UX y calidad de Claro">Informe</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="tarjeta proyecto revelar">
+                    <img class="proyecto__imagen proyecto__imagen--movil" src="/images/proyectos/asoreamb.webp" alt="Pantalla de bienvenida de la aplicación móvil Asoreamb" width="475" height="690" loading="lazy">
+                    <div class="proyecto__cuerpo">
+                        <p class="proyecto__tipo">Aplicación móvil</p>
+                        <h3 class="proyecto__titulo">App Asoreamb</h3>
+                        <dl class="proyecto__caso">
+                            <div><dt>Problema</dt><dd>Una empresa de reciclaje necesitaba centralizar su información y las rutas de sus recicladores.</dd></div>
+                            <div><dt>Solución</dt><dd>Aplicación con autenticación, base de datos y mapa de rutas. Se publicó en Google Play y hoy está disponible como demo web.</dd></div>
+                        </dl>
+                        <ul class="tecnologias" aria-label="Tecnologías y normas">
+                            <li>FlutterFlow</li>
+                            <li>Base de datos</li>
+                            <li>UX/UI</li>
+                        </ul>
+                        <p class="proyecto__enlaces">
+                            <a href="https://asoreambapp.flutterflow.app/" target="_blank" rel="noopener" aria-label="Demo de App Asoreamb">Demo</a>
+                            <a href="https://github.com/AlvaroAlfonso/App-Asoreamb-Flutterflow/tree/flutterflow" target="_blank" rel="noopener" aria-label="Repositorio de App Asoreamb">Repositorio</a>
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <nav class="mas-proyectos revelar" aria-labelledby="mas-titulo">
+                <h3 id="mas-titulo">Más proyectos por especialidad</h3>
                 <ul>
-                    <li><a href="#inicio" onclick="seleccionar()">INICIO</a></li>
-                    <li><a href="#sobremi" onclick="seleccionar()">SOBRE MI</a></li>
-                    <li><a href="#skills" onclick="seleccionar()">SKILLS</a></li>
-                    <li><a href="#curriculum" onclick="seleccionar()">CURRICULUM</a></li>
-                    <li><a href="#portafolio" onclick="seleccionar()">PORTAFOLIO</a></li>
-                    <li><a href="#contacto" onclick="seleccionar()">CONTACTO</a></li>
+                    <li><a href="/rutas/html/fullstack.html">Full Stack</a></li>
+                    <li><a href="/rutas/html/prototipado.html">UX/UI y prototipos</a></li>
+                    <li><a href="/rutas/html/no-code.html">No-code y low-code</a></li>
+                    <li><a href="/rutas/html/mobile.html">Aplicaciones móviles</a></li>
                 </ul>
             </nav>
-            <div class="nav-responsive" onclick="mostrarOcutarMenu()">
-                <i class="fa-solid fa-bars"></i> 
-            </div>
-        </header>
-    </div>
-    <!-- SECCION INICIO-->
-    <section id="inicio" class="inicio">
-        <div class="contenido-banner">
-            <div class="contenedor-img">
-                <img src="/images/perfil_image.png" alt="foto_perfil_AlvaroAlfonso3">
-            </div>
-            <div class="contenido">
-                <h1>Hola, soy ÁLVARO ANDRES ALFONSO RODRIGUEZ</h1>
-                <h2>Frontend Developer Jr con enfoque en UX/UI | React • Angular • APIs REST</h2>
-                <div class="redes">
-                    <a href="mailto:aalfonso@uniempresarial.edu.co?subject=Vimos%20tu%20portafolio%20web%20y%20me%20gustaria%20contactarte&body=Hola%2C%20Alvaro%20Andres%20Alfonso%20Rodriguez%20vimos%20tu%20portafolio%20web%2C%20nos%20llama%20la%20atencion%20y%20queremos%20contactarnos%20contigo..." target="_blank" title="Estoy aquí para colaborar. ¡Escríbeme!"><i class="fa-solid fa-envelope-circle-check"></i></a>
-                    <a href="https://www.linkedin.com/in/alvaroalfonso3/" target="_blank" title="Conéctate y descubre mi trayectoria profesional"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://github.com/AlvaroAlfonso" target="_blank" title="Explora mis proyectos y contribuciones en código."><i class="fa-brands fa-github-alt"></i></a>
-                    <a href="https://platzi.com/p/AlvaroAlfonso3/" target="_blank" title="Visita mi perfil y descubre todos mis cursos y diplomas en Platzi"><i class="fa-solid fa-laptop-code"></i></a>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- SECCION SOBRE MI-->
-    <section id="sobremi" class="sobremi">
-        <div class="contenido-seccion">
-            <h2 class="titulo_sobremi">Sobre Mí</h2>
-            <p><span>Hola, soy Alvaro Alfonso, </span>, Frontend Developer Jr con experiencia construyendo interfaces web funcionales, 
-                claras y orientadas a la experiencia de usuario. Me especializo en el desarrollo frontend utilizando JavaScript, React y Angular, 
-                integrando APIs REST y transformando diseños en productos digitales funcionales. Tengo una base sólida en UX/UI, prototipado en Figma y 
-                aplicación de principios de usabilidad, lo que me permite diseñar y desarrollar interfaces enfocadas en reducir fricción y mejorar la interacción del usuario.
-            </p>    
-
-            <p>He trabajado en proyectos reales a través de experiencias freelance, prácticas profesionales y una beca trabajo en entornos institucionales, participando 
-                en el desarrollo de landing pages, sitios web y aplicaciones frontend. Además, cuento con experiencia utilizando WordPress y Webflow para la creación de 
-                soluciones web eficientes, así como en el desarrollo de aplicaciones móviles mediante FlutterFlow. Actualmente soy estudiante de Ingeniería de Software y continúo 
-                fortaleciendo mis habilidades técnicas y de diseño a través de proyectos prácticos. Busco oportunidades donde pueda aportar valor como Frontend Developer Jr, 
-                colaborar con equipos de producto y seguir creciendo profesionalmente en entornos dinámicos como startups o agencias digitales.
-            </p>
-                <div class="fila">
-                    <!-- Datos personales-->
-                    <div class="col">
-                        <h3 class="titulo_sobremi">Datos Personales</h3>
-                        <ul>
-                            <li>
-                                <strong>Fecha de nacimiento</strong>
-                                07 de abril de 1998
-                            </li>
-                            <li>
-                                <strong>Numero de contacto</strong>
-                                (+57) 3158154139
-                            </li>
-                            <li>
-                                <strong>Correo elecrtronico</strong>
-                                alvaroalfonsodev@gmail.com
-                            </li>
-                            <li>
-                                <strong>Landing freelance</strong>
-                                https://ag.dreamtech.tech/ 
-                            </li>
-                            <li>
-                                <strong>Ciudad de residencia</strong>
-                                Bogota
-                            </li>
-                            <li>
-                                <strong>Cargo</strong>
-                                <span>Freelance</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <!-- Intereses -->
-                    <div class="col">
-                        <h3 class="titulo_sobremi">Intereses</h3>
-                        <div class="contenedor-interes">
-                            <div class="interes">
-                                <i class="fa-solid fa-person-swimming"></i>
-                                <span>Natación</span>
-                            </div>
-                            <div class="interes">
-                                <i class="fa-solid fa-headphones-simple"></i>
-                                <span>Musica</span>
-                            </div>
-                            <div class="interes">
-                                <i class="fa-solid fa-plane"></i>
-                                <span>Viajar</span>
-                            </div>
-                            <div class="interes">
-                                <i class="fa-solid fa-dog"></i>
-                                <span>Animales</span>
-                            </div>
-                            <div class="interes">
-                                <i class="fa-solid fa-book-open-reader"></i>
-                                <span>Libros</span>
-                            </div>
-                            <div class="interes">
-                                <i class="fa-solid fa-child-reaching"></i>
-                                <span>Meditacion</span>
-                            </div>
-                            <div class="interes">
-                                <i class="fa-solid fa-bowl-food"></i>
-                                <span>Cocinar</span>
-                            </div>
-                            <div class="interes">
-                                <i class="fa-solid fa-masks-theater"></i>
-                                <span>Teatro</span>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="curriculum-vitae">
-                    <a href="https://drive.google.com/file/d/1-0zAgPYHJHkePdbGt7WB1HDxueNSXDEn/view?usp=sharing" target="_blank" style="text-decoration: none;">
-                        <button>
-                            Descargar curriculum Vitae <i class="fa-solid fa-download"></i>
-                             <span class="overlay"></span>
-                        </button>
-                    </a>
-
-                    <a href="https://docs.google.com/document/d/1iJMvo7udc64T2YF5eQsyxDNLIVmbPkHMylMatpnaNv8/edit?usp=sharing" target="_blank" style="text-decoration: none;">
-                        <button>
-                            Descargar carta presentacion <i class="fa-solid fa-download"></i>
-                            <span class="overlay"></span>
-                        </button>
-                    </a>
-                </div> 
-        </div>
-    </section>
-    <!-- SECCCION SKILLS-->
-    <section class="skills" id="skills">
-        <div class="contenido-seccion">
-            <h2 class="titulo_sobremi">Skills</h2>
-            <div class="fila">
-                <!-- Habilidades técnicas-->
-                <div class="col">
-                    <h3 class="titulo_sobremi">Habilidades Técnicas</h3>
-                    <div class="skill">
-                        <h2 class="titulo_sobremi">Frontend</h2>
-                        <span class="titulo_sobremi">HTML - CSS</span>
-                        <div class="barra-skill">
-                            <div class="progreso html-css">
-                                <span>85%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Javascript</span>
-                        <div class="barra-skill">
-                            <div class="progreso javascript">
-                                <span>90%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">React</span>
-                        <div class="barra-skill">
-                            <div class="progreso react">
-                                <span>75%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Angular</span>
-                        <div class="barra-skill">
-                            <div class="progreso angular">
-                                <span>75%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">API REST</span>
-                        <div class="barra-skill">
-                            <div class="progreso api">
-                                <span>80%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <h2 class="titulo_sobremi">UX - UI Design</h2>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Figma</span>
-                        <div class="barra-skill">
-                            <div class="progreso figma">
-                                <span>90%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Diseño centrado en el usuario</span>
-                        <div class="barra-skill">
-                            <div class="progreso canva">
-                                <span>85%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Prototipado de alta fidelidad</span>
-                        <div class="barra-skill">
-                            <div class="progreso html-y-css">
-                                <span>85%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Pruebas de usabilidad (Jakob Nielsen)</span>
-                        <div class="barra-skill">
-                            <div class="progreso pruebas-nielsen">
-                                <span>85%</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <h3 class="titulo_sobremi">NoCode & LowCode</h2>
-                    
-                    <div class="skill">
-                        <span class="titulo_sobremi">WordPress</span>
-                        <div class="barra-skill">
-                            <div class="progreso wordpress">
-                                <span>90%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Webflow</span>
-                        <div class="barra-skill">
-                            <div class="progreso webflow">
-                                <span>90%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Flutterflow</span>
-                        <div class="barra-skill">
-                            <div class="progreso flutterflow">
-                                <span>70%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <h2 class="titulo_sobremi">Backend - Datos & Control de versiones</h2>
-                    
-                    <div class="skill">
-                        <span class="titulo_sobremi">MySql</span>
-                        <div class="barra-skill">
-                            <div class="progreso sql">
-                                <span>85%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Python</span>
-                        <div class="barra-skill">
-                            <div class="progreso python">
-                                <span>70%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">GitHub</span>
-                        <div class="barra-skill">
-                            <div class="progreso github">
-                                <span>80%</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Habilidades profesionales-->
-                <div class="col">
-                    <h2 class="titulo_sobremi">Habilidades profesionales</h2>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Adaptabilidad</span>
-                        <div class="barra-skill">
-                            <div class="progreso adaptabilidad">
-                                <span>90%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Aprendizaje Autodidacta</span>
-                        <div class="barra-skill">
-                            <div class="progreso aprendizaje-autodidacta">
-                                <span>90%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Proactividad</span>
-                        <div class="barra-skill">
-                            <div class="progreso proactividad">
-                                <span>90%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Creatividad</span>
-                        <div class="barra-skill">
-                            <div class="progreso creatividad">
-                                <span>90%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Resolución de problemas</span>
-                        <div class="barra-skill">
-                            <div class="progreso resolucion-problemas">
-                                <span>85%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Atención al detalle</span>
-                        <div class="barra-skill">
-                            <div class="progreso atencion_detalle">
-                                <span>85%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Gestión del tiempo</span>
-                        <div class="barra-skill">
-                            <div class="progreso gestion-tiempo">
-                                <span>80%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Pensamiento analítico</span>
-                        <div class="barra-skill">
-                            <div class="progreso pensamiento-analitico">
-                                <span>80%</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <span class="titulo_sobremi">Scrum</span>
-                        <div class="barra-skill">
-                            <div class="progreso scrum">
-                                <span>80%</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                </div>
-            </div>
         </div>
     </section>
 
-    <!-- SECCCION CURRICULUM-->
-    <section class="curriculum" id="curriculum">
-        <div class="contenido-seccion">
-            <h2 class="titulo_sobremi">Curriculum Vitae</h2>
-            <div class="fila">
-                <div class="col izquierda">
-                    <h3 class="titulo_sobremi">Educación</h3>
-                    <div class="item izq">
-                        <h4>Ingenieria de software</h4>
-                        <span class="casa">Fundación Universitaria Empresarial De La Cámara De Comercio De Bogotá</span>
-                        <span class="fecha">Abril 2022 - Actualmente | 4.º semestre</span>
-                        <p>Formación enfocada en desarrollo de software y aplicaciones web una formación orientada al desarrollo de soluciones tecnológicas estructuradas. 
-                           He adquirido conocimientos en diseño y gestión de bases de datos, modelado lógico, algoritmos, estructuras de datos, lógica de programación y buenas 
-                           prácticas de software. Esta formación ha fortalecido mi capacidad para estructurar proyectos complejos, comprender arquitecturas lógicas y desarrollar 
-                           aplicaciones web completas y bien estructuradas, complementando mi experiencia práctica en frontend.
-                        </p>
-                        <div class="conectori">
-                            <div class="circuloi"></div>
-                        </div>
-                    </div>
-                    <div class="item izq">
-                        <h4>Licenciatura en Tecnología de la Información — Mención en Desarrollo de Sistemas de Software</h4>
-                        <span class="casa">Florida Global University (USA – Online)</span>
-                        <span class="fecha">2024 – Actualidad | 3.º semestre</span>
-                        <p>Este programa académico está diseñado para desarrollar capacidades técnicas y comunicacionales necesarias en el campo de las tecnologías de la información, 
-                            centrado en la comprensión de tecnologías actuales, la construcción de soluciones empresariales y el trabajo colaborativo con equipos de desarrollo. La mención 
-                            en Desarrollo de Sistemas de Software me ha permitido fortalecer conocimientos en diseño lógico de software, pruebas de sistemas, trabajo con bases de datos 
-                            relacionales y desarrollo de soluciones tecnológicas orientadas a problemas reales, siendo complemento académico ideal para mi perfil como desarrollador frontend.
-                        </p>
-                        <div class="conectori">
-                            <div class="circuloi"></div>
-                        </div>
-                    </div>
-                    <div class="item izq">
-                        <h4>Curso de UX/UI y Usabilidad Aplicada a Productos Digitales</h4>
-                        <span class="casa">Formación Complementaria · Online</span>
-                        <span class="fecha">Febrer 2024 - Septiembre 2024</span>
-                        <p>Curso orientado a la aplicación práctica de principios de experiencia de usuario y usabilidad en productos digitales. Desarrollo de habilidades en diseño centrado en 
-                            el usuario, prototipado de interfaces y evaluación de usabilidad mediante heurísticas de Jakob Nielsen. Aplicación de estos conceptos en proyectos web reales, 
-                            integrando diseño y desarrollo frontend para crear interfaces claras, funcionales y orientadas a la conversión. Enfoque / Habilidades: UX/UI, Usabilidad, Prototipado, 
-                            Arquitectura de la Información, Heurísticas de Jakob Nielsen</p>
-                        <div class="conectori">
-                            <div class="circuloi"></div>
-                        </div>
-                    </div>
-                    <div class="item izq">
-                        <h4>Curso de Análisis Exploratorio de Datos con Python</h4>
-                        <span class="casa">Servicio Nacional de Aprendizaje (SENA) | Formación Complementaria · Online</span>
-                        <span class="fecha">Enero 2025 – Abril 2025</span>
-                        <p>Curso orientado al análisis y exploración de datos utilizando Python, enfocado en la limpieza, transformación y visualización de conjuntos de datos. Aplicación de técnicas 
-                            de análisis exploratorio para identificar patrones, tendencias y posibles mejoras en la toma de decisiones. Desarrollo de habilidades analíticas que complementan mi perfil 
-                            como desarrollador, facilitando una mejor comprensión de datos en proyectos digitales y consumo de información desde APIs. Enfoque / Habilidades: Python, Análisis Exploratorio de Datos (EDA), Limpieza de Datos, Visualización de Datos, Pensamiento Analítico</p>
-                        <div class="conectori">
-                            <div class="circuloi"></div>
-                        </div>
-                    </div>
-                    <div class="item izq">
-                        <h4>Bootcamp Desarrollo Web Full Stack </h4>
-                        <span class="casa">Talento Tech. programa del Ministerio TIC </span>
-                        <span class="fecha">mayo 2024 - noviembre 2024</span>
-                        <p>Participé en el Bootcamp de Desarrollo Web Full Stack de Talento Tech, una iniciativa del Ministerio TIC. Durante este programa, 
-                        consolidé mis conocimientos en HTML, CSS y JavaScript, y adquirí nuevas habilidades en el desarrollo backend con Node.js. Además, 
-                        me familiaricé con metodologías ágiles como Scrum y herramientas de diseño como Figma. La experiencia colaborativa en equipos me 
-                        permitió desarrollar habilidades de trabajo en equipo y comunicación efectiva.</p>
-                        <div class="conectori">
-                            <div class="circuloi"></div>
-                        </div>
-                    </div>
-                    
-                </div>
-                <div class="col derecha">
-                    <h3 class="titulo_sobremi">Experiencia de trabajo</h3>
-                    <div class="item der">
-                        <h4>Desarrollador Web & Soporte Técnico (Remoto)</h4>
-                        <span class="casa">Florida Global University</span>
-                        <span class="fecha">Septiembre 2024 – Actualidad</span>
-                        <p>Desarrollo y optimización de sitios web institucionales utilizando WordPress, con enfoque en usabilidad, 
-                            estructura del contenido y rendimiento. Diseño y prototipado de landing pages en Figma, aplicando principios 
-                            de UX/UI para garantizar experiencias digitales claras y funcionales. Soporte técnico a proyectos web activos, 
-                            asegurando su correcto funcionamiento y estabilidad.
-                        </p>
-                        <br>
-                        <span class="casa">Tecnologías: WordPress, Figma, UX/UI, Soporte Técnico</span>
-                        
-                        <div class="conectord">
-                            <div class="circulod"></div>
-                        </div>
-                    </div>
-                    <div class="item der">
-                        <h4>Frontend Developer & UX/UI Designer (Freelance)</h4>
-                        <span class="casa">Dreamtech.info (emprendimiento) </span>
-                        <span class="fecha">Febrero 2021 – Junio 2025</span>
-                        <p>Desarrollo de sitios web y landing pages para negocios y emprendimientos, utilizando WordPress, Webflow y tecnologías 
-                            frontend. Diseño de interfaces y prototipos de alta fidelidad en Figma, aplicando principios de diseño centrado en el 
-                            usuario. Participación en proyectos con clientes reales, desde el análisis de requerimientos hasta la entrega final 
-                            del producto.
-                        </p>
-                        <br>
-                        <span class="casa">Tecnologías: HTML, CSS, JavaScript, WordPress, Webflow, Figma, UX/UI</span>
-                        <div class="conectord">
-                            <div class="circulod"></div>
-                        </div>
-                    </div>
-                    <div class="item der">
-                        <h4>Consultor de Aplicaciones Móviles | Proyecto FlutterFlow (Freelance)</h4>
-                        <span class="casa"> Dreamtech.info (emprendimiento)</span>
-                        <span class="fecha">Freelance, 8 MESES</span>
-                        <p>Diseñé y desarrollé landing pages personalizadas y altamente efectivas para diversas empresas utilizando Webflow. El proceso 
-                        incluyó la creación de prototipos y wireframes con un enfoque centrado en la experiencia del usuario y la optimización de conversiones. 
-                        Trabajé de manera colaborativa, manteniendo reuniones con los clientes para comprender a fondo sus objetivos comerciales y ofrecer 
-                        soluciones creativas, funcionales y escalables que se alinearan con sus necesidades específicas. Mi enfoque combinó diseño estratégico 
-                        y herramientas innovadoras para garantizar resultados impactantes y medibles.</p>
-                        <br>
-                        <span class="casa">Tecnologías: FlutterFlow, UX/UI, Bases de Datos, Google Play</span>
-                        <div class="conectord">
-                            <div class="circulod"></div>
-                        </div>
-                    </div>
-                    <div class="item der">
-                        <h4>Proyecto de Documentación Web — Claro</h4>
-                        <span class="casa">Proyecto Académico · Universidad</span>
-                        <span class="fecha">febrero 2023 - Julio 2024 </span>
-                        <p> Desarrollo de un proyecto de documentación web orientado a la estandarización y organización de 
-                            información técnica para una plataforma digital. Estructuración de contenidos, jerarquización de 
-                            información y diseño de flujos claros para facilitar la comprensión y navegación del usuario. 
-                            Aplicación de principios de usabilidad y experiencia de usuario, alineados con heurísticas de 
-                            Jakob Nielsen, para mejorar la claridad, accesibilidad y eficiencia de la documentación.
-                        </p>
-                        <br>
-                        <span class="casa">Tecnologías / Enfoque: UX/UI, Arquitectura de la Información, Documentación Web, Usabilidad, 
-                            Heurísticas de Jakob Nielsen
-                        </span>
-                        <div class="conectord">
-                            <div class="circulod"></div>
-                        </div>
-                    </div>
-                    <div class="item der">
-                        <h4>Proyecto E-commerce — Urban & Shop</h4>
-                        <span class="casa">Proyecto Académico · Universidad</span>
-                        <span class="fecha">febrero 2023 - Julio 2024 </span>
-                        <p> Diseñé y desarrollé una aplicación móvil nativa utilizando FlutterFlow para administracion de los usuarios que están
-                        afiliados a la empresa con el proposito de conocer las rutas de los recicladores e informacion de la empresa, Construí una
-                        sólida base de datos y implementé un sistema de sesiones robusto para garantizar la seguridad y eficiencia de la aplicación,
-                        Gestioné todo el proceso de publicación de la aplicación en Google Play Store, asegurando su cumplimiento
-                        con las políticas de la plataforma y su disponibilidad para los usuarios.</p>
-                        <br>
-                        <span class="casa">Tecnologías: HTML, CSS, JavaScript, UX/UI, APIs REST, Mercado Pago API</span>
-                        <div class="conectord">
-                            <div class="circulod"></div>
-                        </div>
-                    </div>
-                </div>
+    <!-- CONTACTO -->
+    <section id="contacto" class="seccion seccion--alterna" aria-labelledby="contacto-titulo">
+        <div class="contenedor">
+            <div class="revelar">
+                <p class="etiqueta">Contacto</p>
+                <h2 class="titulo" id="contacto-titulo">Hablemos de tu vacante o proyecto</h2>
+                <p class="contacto__intro">Escríbeme con los detalles o elige un horario en mi agenda.</p>
             </div>
-        </div>
-    </section>
 
-    <!-- SECCION PORTAFOLIO-->
-    <section class="portafolio" id="portafolio">
-        <div class="contenido-seccion">
-            <h2 class="titulo_sobremi">PORTAFOLIO</h2>
-            <div class="galeria">
-                <a href="/rutas/html/fullstack.html" class="enlace_proyecto">
-                    <div class="proyecto">
-                    <img src="./images/logo_code.png" alt="Proyecto_code:HTML-CSS-JAVASCRIPT">
-                    <div class="overlay">
-                        <h3>Proyectos Full Stack</h3>
-                        <p> Desarrollo de aplicaciones y landing pages utilizando tecnologías frontend como HTML, CSS y JavaScript, 
-                            integrando APIs REST y servicios externos para crear soluciones funcionales y escalables. Enfocado en 
-                            construir productos digitales completos, desde la interfaz hasta la integración con datos y servicios.
-                        </p>
+            <div class="contacto">
+                <!-- Los atributos name son las columnas del Google Sheet: no cambiarlos -->
+                <form class="tarjeta formulario revelar" id="miFormulario" aria-label="Formulario de contacto">
+                    <div class="campo">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" autocomplete="name" required>
                     </div>
+                    <div class="campo">
+                        <label for="empresa">Empresa <span>(opcional)</span></label>
+                        <input type="text" id="empresa" name="empresa" autocomplete="organization">
                     </div>
-                </a>
-                
-                <a href="/rutas/html/prototipado.html" class="enlace_proyecto">
-                   <div class="proyecto">
-                    <img src="./images/logo_figma.png" alt="Proyecto_figma">
-                    <div class="overlay">
-                        <h3>Proyectos UX/UI & Prototipos Web y Mobile</h3>
-                        <p> Diseño y prototipado de interfaces digitales centradas en el usuario, aplicando principios de usabilidad y 
-                            heurísticas de Jakob Nielsen. Creación de prototipos de alta fidelidad para proyectos web y móviles, 
-                            facilitando la validación de ideas antes de su desarrollo.
-                        </p>
-                    </div>        
-                </div> 
-                </a>
-                <a href="/rutas/html/no-code.html" class="enlace_proyecto">
-                    <div class="proyecto">
-                    <img src="./images/logo_wordpress.png" alt="Proyecto_wordpress">
-                    <div class="overlay">
-                        <h3>Proyectos No-Code / Low-Code Solutions</h3>
-                        <p> Desarrollo de sitios web y landing pages utilizando WordPress y Webflow para negocios y proyectos institucionales. 
-                            Enfoque en rapidez de ejecución, claridad del contenido y optimización de la experiencia de usuario sin sacrificar 
-                            calidad técnica.
-                        </p>
+                    <div class="campo">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
                     </div>
-                </div>
-                </a>
-                <a href="/rutas/html/mobile.html" class="enlace_proyecto">
-                <div class="proyecto">
-                    <img src="./images/logo_flutterflow.png" alt="Proyecto_shopify">
-                    <div class="overlay">
-                        <h3>Proyectos Aplicaciones Móviles</h3>
-                        <p>Diseño y desarrollo de aplicaciones móviles utilizando FlutterFlow, integrando bases de datos y sistemas de autenticación. 
-                            Enfoque en crear soluciones móviles funcionales, intuitivas y alineadas con las necesidades reales del usuario.
-                        </p>
+                    <div class="campo">
+                        <label for="telefono">Teléfono o WhatsApp <span>(opcional)</span></label>
+                        <input type="tel" id="telefono" name="telefono" autocomplete="tel">
                     </div>
-                </div>
-                </a>  
-            </div>
-    </section>
-    
-    <!-- SECCION CONTACTO-->
-    <section class="contacto" id="contacto">
-        <div class="contenido-seccion">
-            <h2>CONTACTO</h2>
-            <p> ¡Gracias por llegar hasta el final de mi portafolio! Valoro mucho tu tiempo. Si tienes algún feedback sobre mis 
-                proyectos o te gustaría que hablemos sobre una oportunidad laboral, te invito a dejarme un mensaje en el 
-                formulario o, si lo prefieres, agenda una reunión directa conmigo seleccionando el horario que mejor te convenga.
-                ¡Espero que conectemos pronto!
-            </p>
-            <div class="fila">
-                <!-- FORMULARIO-->
-                <div class="col">
-                    <form id="miFormulario">
-                        <input type="text" name="nombre" placeholder="Nombre completo" required>
-                        <input type="text" name="empresa" placeholder="Nombre de la empresa (Opcional)">
-                        <input type="email" name="email" placeholder="Correo electrónico de contacto" required>
-                        <input type="tel" name="telefono" placeholder="Número de teléfono - WhatsApp (opcional)">
-    
-                        <select name="asunto" class="desplegable" required>
-                            <option value="" disabled selected>Selecciona un asunto...</option>
+                    <div class="campo campo--ancho">
+                        <label for="asunto">Asunto</label>
+                        <select id="asunto" name="asunto" required>
+                            <option value="" disabled selected>Selecciona un asunto</option>
                             <option value="feedback">Feedback del portafolio</option>
                             <option value="contacto">Interés por contactar</option>
-                            <option value="vacante">Oportunidad Laboral (Vacante Jr)</option>
+                            <option value="vacante">Oportunidad Laboral (Full Stack / UX-UI)</option>
                             <option value="freelance">Propuesta de Proyecto Freelance</option>
                             <option value="colaboracion">Consulta Técnica / Colaboración</option>
                         </select>
-    
-                        <textarea name="mensaje" id="mensaje" cols="30" rows="10" placeholder="Dejame un mensaje"></textarea>
-    
-                        <button type="submit" id="btnEnviar">
-                         Enviar mensaje <i class="fa-solid fa-paper-plane"></i>
-                        <span class="overlay"></span>
-                        </button>
-                    </form>
-                </div>
-
-                <!-- MAPA-->
-                <div class="col">
-                    <img src="./images/googleCalendar3.png" alt="fondo_mapa" >
-                    <div class="info">
-                        <ul>
-                            <li>
-                                <i class="fa-solid fa-mobile-screen"></i>
-                                Contactame: (+57) 3158154139
-                            </li>
-                            <li>
-                                <i class="fa-solid fa-envelope"></i>
-                                Email: alvaroalfonsodev@gmail.com
-                            </li>
-                            <!-- Google Calendar Appointment Scheduling begin -->
-                            <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
-                            <script src="https://calendar.google.com/calendar/scheduling-button-script.js" async></script>
-                            <script>
-                            (function() {
-                                 var target = document.currentScript;
-                            window.addEventListener('load', function() {
-                                calendar.schedulingButton.load({
-                                url: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ20nWgpVVpgpSfGHclygLggbTnAOsP0XhSrzp8dAimkn42NNTggeEUD0H_AV8W-cDQNy4P1tf1C?gv=true',
-                                color: '#039BE5',
-                                label: 'Programar una cita',
-                                target,
-                                });
-                            });
-                            })();
-                            </script>
-                            <!-- end Google Calendar Appointment Scheduling -->
-                        </ul>
                     </div>
-                </div>
+                    <div class="campo campo--ancho">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+                    </div>
+                    <div class="campo--ancho formulario__envio">
+                        <button class="boton boton--principal" type="submit" id="btnEnviar">Enviar mensaje</button>
+                        <p class="formulario__estado" id="estadoFormulario" role="status"></p>
+                    </div>
+                </form>
+
+                <aside class="tarjeta agenda revelar" aria-labelledby="agenda-titulo">
+                    <h3 class="agenda__titulo" id="agenda-titulo">Agenda una reunión</h3>
+                    <p>Elige el día y la hora que te convengan. Recibirás la confirmación en tu correo.</p>
+                    <a class="boton boton--principal" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ20nWgpVVpgpSfGHclygLggbTnAOsP0XhSrzp8dAimkn42NNTggeEUD0H_AV8W-cDQNy4P1tf1C?gv=true" target="_blank" rel="noopener" data-agenda>Ver horarios disponibles</a>
+
+                    <dl class="agenda__datos">
+                        <div><dt>Correo</dt><dd><a href="mailto:alvaroalfonsodev@gmail.com">alvaroalfonsodev@gmail.com</a></dd></div>
+                        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/alvaroalfonso3/" target="_blank" rel="noopener">alvaroalfonso3</a></dd></div>
+                        <div><dt>Ubicación</dt><dd>Bogotá, Colombia</dd></div>
+                    </dl>
+                </aside>
             </div>
         </div>
     </section>
-    <a href="https://wa.link/3ogqlh" class="whatsapp-btn-alerta" target="_blank">
-            <span class="efecto-parpadeo"></span>
-            <i class="fa-brands fa-whatsapp"></i>
-        </a>
+    </main>
 
-    
-    <!-- Footer-->
-    <footer>
-        <a href="#inicio" class="arriba">
-            <i class="fa-solid fa-angles-up"></i>
-        </a>
-        <div class="redes">
-            <a href="mailto:aalfonso@uniempresarial.edu.co?subject=Vimos%20tu%20portafolio%20web%20y%20me%20gustaria%20contactarte&body=Hola%2C%20Alvaro%20Andres%20Alfonso%20Rodriguez%20vimos%20tu%20portafolio%20web%2C%20nos%20llama%20la%20atencion%20y%20queremos%20contactarnos%20contigo..." target="_blank" title="Estoy aquí para colaborar. ¡Escríbeme!"><i class="fa-solid fa-envelope-circle-check"></i></a>
-            <a href="https://www.linkedin.com/in/alvaroalfonso3/" target="_blank" title="Conéctate y descubre mi trayectoria profesional"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="https://github.com/AlvaroAlfonso" target="_blank" title="Explora mis proyectos y contribuciones en código."><i class="fa-brands fa-github-alt"></i></a>
-            <a href="https://platzi.com/p/AlvaroAlfonso3/" target="_blank" title="Visita mi perfil y descubre todos mis cursos y diplomas en Platzi"><i class="fa-solid fa-laptop-code"></i></a>
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+        <div class="contenedor pie__fila">
+            <p><a href="#inicio">Álvaro Alfonso</a> <span>Full Stack y UX/UI</span></p>
+            <p class="pie__aviso">Este sitio cuenta visitas sin guardar tu IP ni datos personales.</p>
+            <ul class="redes" aria-label="Perfiles y correo">
+                <li><a href="mailto:alvaroalfonsodev@gmail.com?subject=Vimos%20tu%20portafolio%20web%20y%20nos%20gustar%C3%ADa%20contactarte" aria-label="Enviar correo a Álvaro Alfonso" title="Enviar correo"><i class="fa-solid fa-envelope-circle-check" aria-hidden="true"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/alvaroalfonso3/" target="_blank" rel="me noopener" aria-label="LinkedIn de Álvaro Alfonso" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+                <li><a href="https://github.com/AlvaroAlfonso" target="_blank" rel="me noopener" aria-label="GitHub de Álvaro Alfonso" title="GitHub"><i class="fa-brands fa-github-alt" aria-hidden="true"></i></a></li>
+                <li><a href="https://platzi.com/p/AlvaroAlfonso3/" target="_blank" rel="me noopener" aria-label="Perfil de Álvaro Alfonso en Platzi" title="Platzi"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></a></li>
+            </ul>
         </div>
     </footer>
 
-    <script src="./app.js"></script>
+    <a class="whatsapp" href="https://wa.link/3ogqlh" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Álvaro Alfonso" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
 
+    <!-- AGENDA: app.js carga el calendario la primera vez que se abre -->
+    <dialog class="modal" id="modalAgenda" aria-labelledby="modal-titulo">
+        <div class="modal__caja">
+            <header class="modal__cabecera">
+                <h2 id="modal-titulo">Agenda una reunión</h2>
+                <button class="modal__cerrar" id="cerrarAgenda" type="button" aria-label="Cerrar agenda"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+            </header>
+            <div class="modal__calendario" id="marcoAgenda">
+                <p>Cargando horarios…</p>
+            </div>
+            <p class="modal__respaldo">¿No carga? <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ20nWgpVVpgpSfGHclygLggbTnAOsP0XhSrzp8dAimkn42NNTggeEUD0H_AV8W-cDQNy4P1tf1C?gv=true" target="_blank" rel="noopener">Abrir la agenda en otra pestaña</a></p>
+        </div>
+    </dialog>
+
+    <script src="/app.js"></script>
+    <script src="/visitas.js"></script>
 </body>
 </html>

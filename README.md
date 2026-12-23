@@ -1,68 +1,58 @@
-🌐 Portafolio Web — Álvaro Alfonso
+# Álvaro Alfonso | Full Stack y UX/UI
 
-Este repositorio contiene el código fuente de mi portafolio web personal, donde presento proyectos reales desarrollados en frontend, diseño UX/UI, soluciones no-code/low-code y aplicaciones móviles.
-El objetivo del portafolio es mostrar cómo pienso, cómo diseño y cómo ejecuto productos digitales, más allá del resultado visual.
+Código fuente de mi portafolio: **[alvaroalfonso.github.io](https://alvaroalfonso.github.io/)**
 
-👨‍💻 Sobre mí
+Soy desarrollador Full Stack y diseñador UX/UI en Bogotá, Colombia. Diseño y desarrollo aplicaciones web y móviles, plataformas e-commerce y software a la medida, desde el prototipo en Figma hasta la base de datos. Evalúo la calidad con ISO/IEC 25010 y las heurísticas de Nielsen, y he apoyado consultoría alineada a ISO 9001 e ISO/IEC 20000-1.
 
-Soy Frontend Developer Jr con enfoque en UX/UI, con experiencia construyendo interfaces web funcionales, integrando APIs REST y aplicando principios de usabilidad y diseño centrado en el usuario.
-He trabajado en proyectos reales utilizando HTML, CSS, JavaScript, frameworks como React y Angular, así como herramientas no-code/low-code (WordPress, Webflow) y desarrollo mobile con FlutterFlow.
+## Proyectos
 
-Mi perfil combina ejecución técnica + criterio de diseño, orientado a startups, agencias digitales y equipos de desarrollo.
+| Proyecto | Qué es | Tecnologías | Enlaces |
+|---|---|---|---|
+| **CRM multi-tenant** | Un solo sistema para varias empresas, con los datos de cada una separados | Angular, TypeScript, Fastify, PostgreSQL | [Repositorio](https://github.com/AlvaroAlfonso/tenant_practicas) |
+| **PSP-AES** | Sitio corporativo del sector educativo | WordPress, Elementor | [Sitio](https://psp-aes.com/) |
+| **Urban & Shop** | E-commerce académico con pago en modo de pruebas | HTML, CSS, JavaScript, API de Mercado Pago | [Demo](https://proyect-urbanshop.netlify.app/) |
+| **MindBridge** | Agente de IA para una primera orientación emocional | JavaScript, API de Gemini | [Demo](https://proyect-mindbringe.netlify.app/) |
+| **App Asoreamb** | Aplicación móvil para una empresa de reciclaje | FlutterFlow | [Demo](https://asoreambapp.flutterflow.app/) |
+| **Auditoría UX de Claro** | Evaluación académica de usabilidad y calidad | ISO/IEC 25010, Nielsen, WAVE | [Informe](https://docs.google.com/document/d/1selpt3oZhjb-WzqtYML5k7cuNEuYHp4rMZRU-AV9-jI/edit?usp=sharing) |
 
-🧱 ¿Qué encontrarás en este portafolio?
+Hay más casos por especialidad: [Full Stack](https://alvaroalfonso.github.io/rutas/html/fullstack.html), [UX/UI](https://alvaroalfonso.github.io/rutas/html/prototipado.html), [No-code](https://alvaroalfonso.github.io/rutas/html/no-code.html) y [Móviles](https://alvaroalfonso.github.io/rutas/html/mobile.html).
 
-El portafolio está organizado en cuatro bloques principales:
+## Stack
 
-🔹 Proyectos Full Stack (Frontend)
+- **Frontend:** JavaScript, TypeScript, Angular, React, HTML5, CSS3, Tailwind CSS
+- **Backend y datos:** Node.js, Express, Fastify, Python, PostgreSQL, MySQL
+- **Arquitectura:** hexagonal, microservicios, multi-tenant, MVC
+- **UX/UI y calidad:** Figma, pruebas de usabilidad, heurísticas de Nielsen, ISO/IEC 25010
+- **Low-code e IA:** WordPress, Webflow, FlutterFlow, n8n, API de Gemini
+- **Herramientas:** Docker, Git, Scrum, Kanban
 
-Proyectos desarrollados principalmente con código, enfocados en la construcción de interfaces web sólidas y la integración de servicios externos mediante APIs REST.
-Ejemplos:
+## Cómo está hecho este sitio
 
-* E-commerce frontend con integración de pasarela de pagos (Mercado Pago – modo sandbox)
-* Landing page interactiva con agente de inteligencia artificial
+HTML, CSS y JavaScript puros, sin frameworks ni proceso de compilación.
 
-🔹 UX/UI & Prototipos
+- HTML semántico y datos estructurados JSON-LD, para buscadores, ATS y agentes de IA.
+- Diseño adaptable, navegación con teclado y respeto por la preferencia de movimiento reducido.
+- Formulario conectado a Google Sheets con Apps Script, y agenda con Google Calendar.
 
-Proyectos de diseño, prototipado y documentación UX, enfocados en análisis de usabilidad, arquitectura de la información y validación de experiencias antes del desarrollo.
-Incluye análisis aplicando heurísticas de Jakob Nielsen y prototipos web y mobile realizados en Figma.
+```
+index.html      Página principal
+style.css       Estilos de todo el sitio
+app.js          Menú, formulario, agenda y animaciones
+visitas.js      Registro anónimo de visitas
+apps-script/    Código de Google que recibe las visitas
+rutas/html/     Proyectos por especialidad
+documentos/     CV y carta de presentación
+images/         Imágenes
+```
 
-🔹 No-Code / Low-Code Solutions
+Para verlo en tu equipo:
 
-Sitios web y landing pages desarrollados con WordPress y Webflow, orientados a negocios e instituciones, priorizando rapidez de ejecución, claridad del contenido y experiencia de usuario.
+```
+python -m http.server 5500
+```
 
-🔹 Aplicaciones Móviles
+Luego abre `http://localhost:5500`.
 
-Aplicaciones móviles desarrolladas con FlutterFlow, integrando flujos de usuario, bases de datos y sistemas de autenticación, orientadas a resolver necesidades reales.
+## Contacto
 
-🛠️ Tecnologías principales
-
-- Frontend: HTML, CSS, JavaScript
-- Frameworks: React, Angular
-- UX/UI: Figma, Diseño centrado en el usuario, Heurísticas de Jakob Nielsen
-- APIs: Consumo de APIs REST, integraciones externas
-- No-Code / Low-Code: WordPress, Webflow, FlutterFlow
-- Herramientas: GitHub, Metodologías ágiles (Scrum)
-
-
-🚀 Objetivo del proyecto
-
-Este portafolio está diseñado para:
-
-- Mostrar proyectos defendibles en entrevistas
-- Reflejar mi forma de trabajar como Frontend Developer Jr
-- Facilitar a reclutadores y equipos técnicos evaluar mis habilidades de forma clara y rápida
-
-🔗 Enlaces
-
-🌐 Portafolio online: https://alvaroalfonso.github.io/ <br>
-💼 LinkedIn: https://www.linkedin.com/in/alvaroalfonso3/ <br>
-📂 GitHub: https://github.com/alvaroalfonso <br>
-
-📩 Contacto
-
-Si deseas conocer más sobre mi trabajo o explorar oportunidades de colaboración, puedes contactarme a través de LinkedIn.
-
-📝 Nota final
-
-Este portafolio se encuentra en constante evolución, pero cada proyecto aquí presentado refleja experiencia real, decisiones técnicas y aprendizaje aplicado.
+[alvaroalfonsodev@gmail.com](mailto:alvaroalfonsodev@gmail.com) | [LinkedIn](https://www.linkedin.com/in/alvaroalfonso3/) | [Agendar una reunión](https://alvaroalfonso.github.io/#contacto)

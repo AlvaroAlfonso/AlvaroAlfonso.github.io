@@ -1,158 +1,140 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aplicaciones móviles | Proyectos de Álvaro Alfonso</title>
+    <meta name="description" content="Aplicaciones móviles de Álvaro Alfonso: App Asoreamb, desarrollada en FlutterFlow para una empresa de reciclaje.">
+    <meta name="author" content="Álvaro Andrés Alfonso Rodríguez">
+    <meta name="theme-color" content="#0F1115">
+    <link rel="canonical" href="https://alvaroalfonso.github.io/rutas/html/mobile.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:url" content="https://alvaroalfonso.github.io/rutas/html/mobile.html">
+    <meta property="og:title" content="Aplicaciones móviles | Proyectos de Álvaro Alfonso">
+    <meta property="og:description" content="Aplicaciones móviles de Álvaro Alfonso: App Asoreamb, desarrollada en FlutterFlow para una empresa de reciclaje.">
+    <meta property="og:image" content="https://alvaroalfonso.github.io/images/perfil_image.png">
+
+    <!-- Avisa al CSS que hay JavaScript: sin él, nada queda oculto -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400..800&family=Righteous&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-        <title>Proyectos mobile</title>
-    <link rel="stylesheet" href="/rutas/css/mobile.css">
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-<!-- MENU ENCABEZADO-->
-    <div class="contenedor-header">
-        <header>
-            <div class="logo">
-                <a href="/index.html">@AlvaroAlfonso3</a>
-            </div>
-            <nav id="nav">
-                <ul>
-                    <li><a href="../../index.html#inicio" onclick="seleccionar()">INICIO</a></li>
-                    <li><a href="../../index.html#sobremi" onclick="seleccionar()">SOBRE MI</a></li>
-                    <li><a href="../../index.html#skills" onclick="seleccionar()">SKILLS</a></li>
-                    <li><a href="../../index.html#curriculum" onclick="seleccionar()">CURRICULUM</a></li>
-                    <li><a href="../../index.html#portafolio" onclick="seleccionar()">PORTAFOLIO</a></li>
-                    <li><a href="../../index.html#contato" onclick="seleccionar()">CONTACTO</a></li>
+    <!-- ENCABEZADO -->
+    <header class="cabecera" id="cabecera">
+        <div class="cabecera__fila contenedor">
+            <a class="cabecera__marca" href="/#inicio">@AlvaroAlfonso3</a>
+
+            <nav class="menu" id="menu" aria-label="Navegación principal">
+                <ul class="menu__lista">
+                    <li><a href="/#sobremi">Sobre mí</a></li>
+                    <li><a href="/#curriculum">Experiencia</a></li>
+                    <li><a href="/#skills">Stack</a></li>
+                    <li><a href="/#portafolio" aria-current="page">Proyectos</a></li>
+                    <li><a href="/#contacto">Contacto</a></li>
                 </ul>
+                <a class="boton boton--secundario boton--compacto" href="/documentos/CV-Alvaro-Alfonso.pdf" download>Descargar CV</a>
             </nav>
-            <div class="nav-responsive" onclick="mostrarOcutarMenu()">
-                <i class="fa-solid fa-bars"></i> 
+
+            <button class="menu-boton" id="menuBoton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="portada" aria-labelledby="portada-titulo">
+            <div class="contenedor">
+                <a class="portada__volver" href="/#portafolio">Volver a proyectos</a>
+                <p class="etiqueta">Aplicaciones móviles</p>
+                <h1 id="portada-titulo">Del prototipo a la tienda</h1>
+                <p class="portada__intro">Aplicaciones móviles con datos, autenticación y publicación, desarrolladas en FlutterFlow.</p>
             </div>
-        </header>
-    </div>
-    <section id="sobremi" class="sobremi">
-        <div class="contenido-seccion">
-        <h2 class="titulo_sobremi">Aplicaciones Móviles</h2>
-            <p>En esta sección presento proyectos de aplicaciones móviles desarrollados utilizando 
-                FlutterFlow, enfocados en resolver necesidades reales mediante soluciones funcionales, 
-                intuitivas y orientadas al usuario. Estos proyectos reflejan mi capacidad para diseñar
-                y construir experiencias móviles completas, integrando lógica, datos y 
-                experiencia de usuario.
-            </p>    
-    </div>
-    </section>
-    <section id="proyectos" class="proyectos">
-        <div class="caja-imagen">
-            <img src="../../images/asoreambApp.png" alt="Proyecto_urban&shop">
-        </div>
-        
-        <div class="caja-informacion">
-            <h1 class="titulo_principal"> Aplicación Móvil para Empresa de Reciclaje (Asoreamb)</h1>
+        </section>
 
-            <h2 class="titulo_proyectos"> Tipo de proyecto:</h2>
-            <p class="parrafos"> Documentación UX / Análisis de usabilidad web</p>
-
-            <h3 class="titulo_descripcion">Descripción del proyecto</h3>
-            <p class="parrafos">Desarrollo de una aplicación móvil orientada a la gestión de usuarios
-                y rutas operativas para una empresa de reciclaje. El objetivo fue facilitar el 
-                acceso a información relevante de la empresa y optimizar la visualización de rutas 
-                para los usuarios afiliados.
-            </p>
-
-            <h3 class="titulo_aporte">Mi aporte</h3>
-            <p class="parrafos">Diseñé y desarrollé la aplicación móvil utilizando FlutterFlow, implementando
-                la estructura de pantallas, flujos de usuario y lógica de la aplicación. Integré una base de datos 
-                y un sistema de autenticación para garantizar el acceso seguro y la correcta gestión de la información. 
-                Además, gestioné el proceso de publicación en Google Play Store.
-            </p>
-
-            <h4 class="titulo_tecnologias">Metodología / Enfoque</h4>
-            <p class="parrafos">FlutterFlow, UX/UI, Bases de Datos, Autenticación, Google Play
-            </p>
-
-            <h4 class="resultados">Resultado / Aprendizaje</h4>
-            <p class="parrafos">Este proyecto fortaleció mi experiencia en el desarrollo de aplicaciones móviles funcionales, 
-                así como la integración de datos y sistemas de autenticación dentro de entornos mobile.
-            </p>
-
-
-            <a href="https://github.com/AlvaroAlfonso/App-Asoreamb-Flutterflow/tree/flutterflow" target="_blank">
-                <button class="btn_repositorio">
-                   Repositorio (GitHub)
-                </button>
-            </a>
-            <a href="https://asoreambapp.flutterflow.app/" target="_blank">
-                <button class="btn_repositorio">
-                    Ver Aplicacion
-                </button>
-            </a>
-        </div>
-
-    </section>
-    <section class="portafolio" id="portafolio">
-        <div class="contenido-seccion">
-            <h2 class="titulo_sobremi">Otros proyectos</h2>
-            <div class="galeria">
-                <a href="fullstack.html" class="enlace_proyecto">
-                <div class="proyecto">
-                    <img src="../../images/logo_code.png" alt="Proyecto_code:HTML-CSS-JAVASCRIPT">
-                    <div class="overlay">
-                        <h3>Proyectos Full Stack</h3>
-                        <p> Desarrollo de aplicaciones y landing pages utilizando tecnologías frontend como HTML, CSS y JavaScript, 
-                            integrando APIs REST y servicios externos para crear soluciones funcionales y escalables. Enfocado en 
-                            construir productos digitales completos, desde la interfaz hasta la integración con datos y servicios.
+        <section class="seccion" aria-label="Casos de estudio">
+            <div class="contenedor casos">
+                <article class="tarjeta caso revelar">
+                    <img class="caso__imagen caso__imagen--movil" src="/images/proyectos/asoreamb.webp" alt="Pantalla de bienvenida de la aplicación móvil Asoreamb" width="475" height="690">
+                    <div class="proyecto__cuerpo">
+                        <p class="proyecto__tipo">Aplicación móvil, sector reciclaje</p>
+                        <h2 class="proyecto__titulo">App Asoreamb</h2>
+                        <dl class="proyecto__caso">
+                            <div><dt>Problema</dt><dd>Una empresa de reciclaje necesitaba centralizar su información y las rutas de sus recicladores.</dd></div>
+                            <div><dt>Mi aporte</dt><dd>Diseñé y desarrollé la aplicación en FlutterFlow: pantallas, flujos, base de datos, autenticación y mapa de rutas. También gestioné su publicación.</dd></div>
+                            <div><dt>Resultado</dt><dd>Se publicó en Google Play y hoy está disponible como demo web.</dd></div>
+                        </dl>
+                        <ul class="tecnologias" aria-label="Tecnologías y métodos">
+                            <li>FlutterFlow</li>
+                            <li>Base de datos</li>
+                            <li>Autenticación</li>
+                            <li>UX/UI</li>
+                        </ul>
+                        <p class="proyecto__enlaces">
+                            <a href="https://asoreambapp.flutterflow.app/" target="_blank" rel="noopener" aria-label="Demo de App Asoreamb">Demo</a>
+                            <a href="https://github.com/AlvaroAlfonso/App-Asoreamb-Flutterflow/tree/flutterflow" target="_blank" rel="noopener" aria-label="Repositorio de App Asoreamb">Repositorio</a>
                         </p>
                     </div>
-                </div>
-                </a>
-                <a href="prototipado.html" class="enlace_proyecto">
-                <div class="proyecto">
-                    <img src="../../images/logo_figma.png" alt="Proyecto_code:HTML-CSS-JAVASCRIPT">
-                    <div class="overlay">
-                    <h3>Proyectos UX/UI <span class="ampersand"> &amp; </span> Prototipos Web y Mobile</h3>
-                    <p> Diseño y prototipado de interfaces digitales centradas en el usuario, aplicando principios de usabilidad y 
-                        heurísticas de Jakob Nielsen. Creación de prototipos de alta fidelidad para proyectos web y móviles, 
-                        facilitando la validación de ideas antes de su desarrollo.
-                    </p>
-                    </div>
-                </div>
-                </a>  
-                
-                <a href="no-code.html" class="enlace_proyecto">
-                    <div class="proyecto">
-                    <img src="../../images/logo_wordpress.png" alt="Proyecto_code:HTML-CSS-JAVASCRIPT">
-                    <div class="overlay">
-                        <h3>Proyectos No-Code / Low-Code Solutions</h3>
-                        <p> Desarrollo de sitios web y landing pages utilizando WordPress y Webflow para negocios y proyectos institucionales. 
-                            Enfoque en rapidez de ejecución, claridad del contenido y optimización de la experiencia de usuario sin sacrificar 
-                            calidad técnica.
-                        </p>
-                    </div>
-                </div>
-                </a>  
+                </article>
             </div>
-        </div>
-    </section>
-    <a href="https://wa.link/3ogqlh" class="whatsapp-btn-alerta" target="_blank">
-        <span class="pulso-rojo"></span>
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
+        </section>
 
-    <!-- Footer-->
-    <footer>
-        <a href="#sobremi" class="arriba">
-            <i class="fa-solid fa-angles-up"></i>
-        </a>
-        <div class="redes">
-            <a href="mailto:aalfonso@uniempresarial.edu.co?subject=Vimos%20tu%20portafolio%20web%20y%20me%20gustaria%20contactarte&body=Hola%2C%20Alvaro%20Andres%20Alfonso%20Rodriguez%20vimos%20tu%20portafolio%20web%2C%20nos%20llama%20la%20atencion%20y%20queremos%20contactarnos%20contigo..." target="_blank" title="Estoy aquí para colaborar. ¡Escríbeme!"><i class="fa-solid fa-envelope-circle-check"></i></a>
-            <a href="https://www.linkedin.com/in/alvaroalfonso3/" target="_blank" title="Conéctate y descubre mi trayectoria profesional"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="https://github.com/AlvaroAlfonso" target="_blank" title="Explora mis proyectos y contribuciones en código."><i class="fa-brands fa-github-alt"></i></a>
-            <a href="https://platzi.com/p/AlvaroAlfonso3/" target="_blank" title="Visita mi perfil y descubre todos mis cursos y diplomas en Platzi"><i class="fa-solid fa-laptop-code"></i></a>
+        <section class="seccion seccion--alterna" aria-labelledby="cierre-titulo">
+            <div class="contenedor cierre__fila">
+                <div>
+                    <h2 class="titulo" id="cierre-titulo">Hablemos de tu vacante o proyecto</h2>
+                    <nav class="mas-proyectos" aria-label="Otras especialidades">
+                        <ul>
+                        <li><a href="/rutas/html/fullstack.html">Full Stack</a></li>
+                        <li><a href="/rutas/html/prototipado.html">UX/UI y prototipos</a></li>
+                        <li><a href="/rutas/html/no-code.html">No-code y low-code</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <a class="boton boton--principal" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ20nWgpVVpgpSfGHclygLggbTnAOsP0XhSrzp8dAimkn42NNTggeEUD0H_AV8W-cDQNy4P1tf1C?gv=true" target="_blank" rel="noopener" data-agenda>Agendar reunión</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+        <div class="contenedor pie__fila">
+            <p><a href="/#inicio">Álvaro Alfonso</a> <span>Full Stack y UX/UI</span></p>
+            <p class="pie__aviso">Este sitio cuenta visitas sin guardar tu IP ni datos personales.</p>
+            <ul class="redes" aria-label="Perfiles y correo">
+                <li><a href="mailto:alvaroalfonsodev@gmail.com?subject=Vimos%20tu%20portafolio%20web%20y%20nos%20gustar%C3%ADa%20contactarte" aria-label="Enviar correo a Álvaro Alfonso" title="Enviar correo"><i class="fa-solid fa-envelope-circle-check" aria-hidden="true"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/alvaroalfonso3/" target="_blank" rel="me noopener" aria-label="LinkedIn de Álvaro Alfonso" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+                <li><a href="https://github.com/AlvaroAlfonso" target="_blank" rel="me noopener" aria-label="GitHub de Álvaro Alfonso" title="GitHub"><i class="fa-brands fa-github-alt" aria-hidden="true"></i></a></li>
+                <li><a href="https://platzi.com/p/AlvaroAlfonso3/" target="_blank" rel="me noopener" aria-label="Perfil de Álvaro Alfonso en Platzi" title="Platzi"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></a></li>
+            </ul>
         </div>
     </footer>
-    
-    <script src="/app.js"></script>
- 
 
+    <a class="whatsapp" href="https://wa.link/3ogqlh" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Álvaro Alfonso" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+
+    <!-- AGENDA: app.js carga el calendario la primera vez que se abre -->
+    <dialog class="modal" id="modalAgenda" aria-labelledby="modal-titulo">
+        <div class="modal__caja">
+            <header class="modal__cabecera">
+                <h2 id="modal-titulo">Agenda una reunión</h2>
+                <button class="modal__cerrar" id="cerrarAgenda" type="button" aria-label="Cerrar agenda"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+            </header>
+            <div class="modal__calendario" id="marcoAgenda">
+                <p>Cargando horarios…</p>
+            </div>
+            <p class="modal__respaldo">¿No carga? <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ20nWgpVVpgpSfGHclygLggbTnAOsP0XhSrzp8dAimkn42NNTggeEUD0H_AV8W-cDQNy4P1tf1C?gv=true" target="_blank" rel="noopener">Abrir la agenda en otra pestaña</a></p>
+        </div>
+    </dialog>
+
+    <script src="/app.js"></script>
+    <script src="/visitas.js"></script>
 </body>
 </html>

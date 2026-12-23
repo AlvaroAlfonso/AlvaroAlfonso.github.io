@@ -1,296 +1,200 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UX/UI y prototipos | Proyectos de Álvaro Alfonso</title>
+    <meta name="description" content="Proyectos UX/UI de Álvaro Alfonso: auditoría con heurísticas de Nielsen e ISO/IEC 25010 y prototipos web y móviles en Figma.">
+    <meta name="author" content="Álvaro Andrés Alfonso Rodríguez">
+    <meta name="theme-color" content="#0F1115">
+    <link rel="canonical" href="https://alvaroalfonso.github.io/rutas/html/prototipado.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:url" content="https://alvaroalfonso.github.io/rutas/html/prototipado.html">
+    <meta property="og:title" content="UX/UI y prototipos | Proyectos de Álvaro Alfonso">
+    <meta property="og:description" content="Proyectos UX/UI de Álvaro Alfonso: auditoría con heurísticas de Nielsen e ISO/IEC 25010 y prototipos web y móviles en Figma.">
+    <meta property="og:image" content="https://alvaroalfonso.github.io/images/perfil_image.png">
+
+    <!-- Avisa al CSS que hay JavaScript: sin él, nada queda oculto -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400..800&family=Righteous&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-        <title>Proyectos Diseño Ux - Ui</title>
-    <link rel="stylesheet" href="/rutas/css/prototipado.css">
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-<!-- MENU ENCABEZADO-->
-    <div class="contenedor-header">
-        <header>
-            <div class="logo">
-                <a href="/index.html">@AlvaroAlfonso3</a>
-            </div>
-            <nav id="nav" >
-                <ul>
-                    <li><a href="../../index.html#inicio" onclick="seleccionar()">INICIO</a></li>
-                    <li><a href="../../index.html#sobremi" onclick="seleccionar()">SOBRE MI</a></li>
-                    <li><a href="../../index.html#skills" onclick="seleccionar()">SKILLS</a></li>
-                    <li><a href="../../index.html#curriculum" onclick="seleccionar()">CURRICULUM</a></li>
-                    <li><a href="../../index.html#portafolio" onclick="seleccionar()">PORTAFOLIO</a></li>
-                    <li><a href="../../index.html#contato" onclick="seleccionar()">CONTACTO</a></li>
+    <!-- ENCABEZADO -->
+    <header class="cabecera" id="cabecera">
+        <div class="cabecera__fila contenedor">
+            <a class="cabecera__marca" href="/#inicio">@AlvaroAlfonso3</a>
+
+            <nav class="menu" id="menu" aria-label="Navegación principal">
+                <ul class="menu__lista">
+                    <li><a href="/#sobremi">Sobre mí</a></li>
+                    <li><a href="/#curriculum">Experiencia</a></li>
+                    <li><a href="/#skills">Stack</a></li>
+                    <li><a href="/#portafolio" aria-current="page">Proyectos</a></li>
+                    <li><a href="/#contacto">Contacto</a></li>
                 </ul>
+                <a class="boton boton--secundario boton--compacto" href="/documentos/CV-Alvaro-Alfonso.pdf" download>Descargar CV</a>
             </nav>
-            <div class="nav-responsive" onclick="mostrarOcutarMenu()">
-                <i class="fa-solid fa-bars"></i> 
+
+            <button class="menu-boton" id="menuBoton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="portada" aria-labelledby="portada-titulo">
+            <div class="contenedor">
+                <a class="portada__volver" href="/#portafolio">Volver a proyectos</a>
+                <p class="etiqueta">UX/UI y prototipos</p>
+                <h1 id="portada-titulo">Diseño probado antes de programar</h1>
+                <p class="portada__intro">Evaluación de usabilidad y prototipos en Figma para resolver las dudas del producto antes de invertir en desarrollo.</p>
             </div>
-        </header>
-    </div>
-    <section id="sobremi" class="sobremi">
-        <div class="contenido-seccion">
-        <h2 class="titulo_sobremi">Proyectos UX/UI  |  Prototipos Web y Mobile</h2>
-            <p>En esta sección presento proyectos de diseño, prototipado y documentación UX, 
-                enfocados en el análisis, la estructura de la información y la evaluación 
-                de la experiencia de usuario. Trabajo aplicando principios de diseño centrado 
-                en el usuario y heurísticas de usabilidad de Jakob Nielsen, realizando análisis
-                exhaustivos de interfaces existentes y diseñando soluciones orientadas a mejorar 
-                la claridad, accesibilidad y eficiencia de productos digitales antes de su desarrollo.
-            </p>    
-    </div>
-    </section>
-    <section id="proyectos" class="proyectos">
-        <div class="caja-imagen">
-            <img src="../../images/informe_claro.png" alt="informeClaro_usabilidad">
-        </div>
-        <div class="caja-informacion">
-            <h1 class="titulo_principal"> Documentación Web y Análisis de Usabilidad — Claro</h1>
+        </section>
 
-            <h2 class="titulo_proyectos"> Tipo de proyecto:</h2>
-            <p class="parrafos"> Documentación UX / Análisis de usabilidad web</p>
-
-            <h3 class="titulo_descripcion">Descripción del proyecto</h3>
-            <p class="parrafos">Proyecto de análisis y documentación UX enfocado en evaluar la experiencia 
-                de usuario del sitio web de Claro. El objetivo fue identificar problemas de usabilidad, 
-                estructura de la información y navegación, y proponer mejoras basadas en principios 
-                reconocidos de experiencia de usuario.
-            </p>
-
-            <h3 class="titulo_aporte">Mi aporte</h3>
-            <p class="parrafos">Realicé un análisis exhaustivo de la interfaz, evaluando flujos de navegación, 
-                jerarquía visual y claridad del contenido. Apliqué las heurísticas de usabilidad de Jakob Nielsen 
-                para detectar fricciones en la experiencia del usuario y documenté hallazgos y recomendaciones 
-                de mejora de forma estructurada y comprensible.
-            </p>
-
-            <h4 class="titulo_tecnologias">Metodología / Enfoque</h4>
-            <p class="parrafos">Análisis heurístico, arquitectura de la información, evaluación de experiencia 
-                de usuario, documentación UX.
-            </p>
-
-            <h4 class="resultados">Resultado / Aprendizaje</h4>
-            <p class="parrafos">Este proyecto fortaleció mi capacidad para analizar productos digitales 
-                existentes, identificar problemas reales de usabilidad y comunicar soluciones 
-                claras que pueden ser implementadas por equipos de diseño y desarrollo.
-            </p>
-
-            <div class="caja">
-                <a href="https://docs.google.com/document/d/1selpt3oZhjb-WzqtYML5k7cuNEuYHp4rMZRU-AV9-jI/edit?usp=sharing" target="_blank">
-                <button class="btn_repositorio">
-                Ver Documentacion
-                </button>
-                </a> 
-            </div>
-
-           
-        </div>
-
-    </section>
-    <section id="proyectos" class="proyectos">
-        <div class="caja-imagen">
-            <img src="../../images/urban_shop.png" alt="urban_shop_diseño">
-        </div>
-        <div class="caja-informacion">
-            <h1 class="titulo_principal"> UX/UI — Urban <span class="ampersand"> &amp; </span> Shop</h1>
-
-            <h2 class="titulo_proyectos"> Tipo de proyecto:</h2>
-            <p class="parrafos"> Diseño UX/UI y prototipado web</p>
-
-            <h3 class="titulo_descripcion">Descripción del proyecto</h3>
-            <p class="parrafos">Proyecto de diseño UX/UI orientado a la creación de una experiencia e-commerce clara
-                y coherente para una marca de moda reciclable. El objetivo fue definir la estructura visual y los 
-                flujos de navegación que facilitaran la exploración de productos y la conversión del usuario.
-            </p>
-
-            <h3 class="titulo_aporte">Mi aporte</h3>
-            <p class="parrafos">Diseñé y prototipé la interfaz web en Figma, definiendo la arquitectura de la información, 
-                jerarquía visual y flujos de usuario. Apliqué principios de diseño centrado en el usuario para garantizar 
-                una navegación intuitiva y alineada con los valores de la marca, sirviendo como base para el desarrollo 
-                frontend posterior.
-            </p>
-
-            <h4 class="titulo_tecnologias">Metodología / Enfoque</h4>
-            <p class="parrafos">UX/UI, prototipado de alta fidelidad, arquitectura de la información, diseño centrado en el usuario.
-            </p>
-
-            <h4 class="resultados">Resultado / Aprendizaje</h4>
-            <p class="parrafos">El proyecto reforzó mi capacidad para traducir objetivos de negocio en interfaces funcionales, y para 
-                conectar procesos de diseño con la ejecución técnica en proyectos web reales.
-            </p>
-
-
-            <a href="https://www.figma.com/design/ODg5IOUgKJYOEpJsZ7jslb/proyectoUni-paula--Copy-?node-id=0-1&t=t8XbfHRsQco8WY0p-1" target="_blank">
-                <button class="btn_repositorio">
-                    Ver diseño (Figma)
-                </button>
-            </a>
-            <a href="https://www.figma.com/proto/ODg5IOUgKJYOEpJsZ7jslb/proyectoUni-paula--Copy-?node-id=1-2&p=f&t=N3Tq0kZFMPUUP3dy-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2" target="_blank">
-                <button class="btn_diseño">
-                    Ver Prototipado (Figma)
-                </button>
-            </a>
-        </div>
-    </section>
-    <section id="proyectos" class="proyectos">
-        <div class="caja-imagen">
-            <img src="../../images/zonafit.png" alt="Zonafit_diseño">
-        </div>
-        <div class="caja-informacion">
-            <h1 class="titulo_principal"> UX/UI — Plataforma Web para Gimnasios</h1>
-
-            <h2 class="titulo_proyectos"> Tipo de proyecto:</h2>
-            <p class="parrafos"> Diseño UX/UI y prototipado web</p>
-
-            <h3 class="titulo_descripcion">Descripción del proyecto</h3>
-            <p class="parrafos">Proyecto de diseño UX/UI para una plataforma web orientada
-                a gimnasios, enfocada en presentar servicios, planes y beneficios de forma 
-                clara para facilitar la toma de decisiones del usuario. El objetivo fue 
-                crear una experiencia sencilla, directa y orientada a conversión.
-            </p>
-
-            <h3 class="titulo_aporte">Mi aporte</h3>
-            <p class="parrafos">Diseñé y prototipé la interfaz web en Figma, definiendo la 
-                estructura del contenido, jerarquía visual y flujos de navegación. Apliqué 
-                principios de usabilidad para reducir fricciones en el proceso de exploración 
-                y mejorar la claridad de la información, priorizando una experiencia intuitiva 
-                y accesible.
-            </p>
-
-            <h4 class="titulo_tecnologias">Metodología / Enfoque</h4>
-            <p class="parrafos">UX/UI, prototipado web, arquitectura de la información, diseño 
-                centrado en el usuario.
-            </p>
-
-            <h4 class="resultados">Resultado / Aprendizaje</h4>
-            <p class="parrafos">Este proyecto fortaleció mi capacidad para diseñar interfaces orientadas
-                a objetivos de negocio, equilibrando estética, funcionalidad y experiencia de usuario.
-            </p>
-
-            
-            <a href="IO8c/Wireframing-in-Figma?node-id=0-1&t=I9ORt0uOZA5mC2ZV-1" target="_blank">
-                <button class="btn_repositorio">
-                    Ver diseño (Figma)
-                </button>
-            </a>
-            <a href="https://www.figma.com/proto/GuoxhGPdB8o1fdHlT7IO8c/Wireframing-in-Figma?node-id=108-275&p=f&t=eWrZdJ9MWaqCZY6f-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=108%3A275" target="_blank">
-                <button class="btn_diseño">
-                    Ver Prototipado (Figma)
-                </button>
-            </a>
-        </div>
-    </section>
-    <section id="proyectos" class="proyectos">
-        <div class="caja-imagen">
-            <img src="../../images/Afitness.png" alt="Afitness_diseño">
-        </div>
-        <div class="caja-informacion">
-            <h1 class="titulo_principal"> UX/UI — Aplicación Móvil para Gimnasios</h1>
-
-            <h2 class="titulo_proyectos"> Tipo de proyecto:</h2>
-            <p class="parrafos"> Diseño UX/UI y prototipado mobile</p>
-
-            <h3 class="titulo_descripcion">Descripción del proyecto</h3>
-            <p class="parrafos">Proyecto de diseño UX/UI para una aplicación móvil enfocada 
-                en la gestión y seguimiento de usuarios en gimnasios. El objetivo fue diseñar
-                una experiencia mobile clara que facilitara la interacción del usuario con 
-                funcionalidades clave desde el dispositivo móvil.
-            </p>
-
-            <h3 class="titulo_aporte">Mi aporte</h3>
-            <p class="parrafos">Diseñé y prototipé la aplicación móvil en Figma, definiendo flujos 
-                de usuario, pantallas clave y patrones de interacción mobile. Apliqué principios 
-                de usabilidad y diseño centrado en el usuario para garantizar una experiencia intuitiva, 
-                fluida y adaptada a contextos móviles.
-            </p>
-
-            <h4 class="titulo_tecnologias">Metodología / Enfoque</h4>
-            <p class="parrafos">UX/UI, prototipado mobile, flujos de usuario, usabilidad.
-            </p>
-
-            <h4 class="resultados">Resultado / Aprendizaje</h4>
-            <p class="parrafos">El proyecto reforzó mi comprensión del diseño mobile-first y la adaptación 
-                de experiencias digitales a distintos dispositivos y contextos de uso.
-            </p>
-
-            
-                <a href="https://www.figma.com/design/PzB9xEqchQ6Q90XVl0uXas/Untitled?node-id=0-1&t=hbPkeHoruRZQGZeY-1" target="_blank">
-                <button class="btn_repositorio">
-                    Ver diseño (Figma)
-                </button>
-            </a>
-            <a href="https://www.figma.com/proto/PzB9xEqchQ6Q90XVl0uXas/Untitled?node-id=65-3&p=f&t=BNZVMKfly4PJ56bU-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=65%3A3" target="_blank">
-                <button class="btn_diseño">
-                    Ver Prototipado (Figma)
-                </button>
-            </a>
-            
-        </div>
-    </section>
-    <section class="portafolio" id="portafolio">
-        <div class="contenido-seccion">
-            <h2 class="titulo_sobremi">Otros proyectos</h2>
-            <div class="galeria">
-                <a href="fullstack.html" class="enlace_proyecto">
-                    <div class="proyecto">
-                        <img src="../../images/logo_code.png" alt="card_diseño_prototipado">
-                        <div class="overlay">
-                           <h3>Proyectos Full Stack</h3>
-                            <p> Desarrollo de aplicaciones y landing pages utilizando tecnologías frontend como HTML, CSS y JavaScript, 
-                            integrando APIs REST y servicios externos para crear soluciones funcionales y escalables. Enfocado en 
-                            construir productos digitales completos, desde la interfaz hasta la integración con datos y servicios.
-                            </p>
-                        </div>
-                    </div>
-                </a> 
-                <a href="no-code.html" class="enlace_proyecto">
-                    <div class="proyecto">
-                    <img src="../../images/logo_wordpress.png" alt="card_lowCode">
-                    <div class="overlay">
-                        <h3>Proyectos No-Code / Low-Code Solutions</h3>
-                        <p> Desarrollo de sitios web y landing pages utilizando WordPress y Webflow para negocios y proyectos institucionales. 
-                            Enfoque en rapidez de ejecución, claridad del contenido y optimización de la experiencia de usuario sin sacrificar 
-                            calidad técnica.
+        <section class="seccion" aria-label="Casos de estudio">
+            <div class="contenedor casos">
+                <article class="tarjeta caso revelar">
+                    <img class="caso__imagen" src="/images/proyectos/auditoria-claro.webp" alt="Fragmento del informe de usabilidad del sitio web de Claro Colombia" width="533" height="300">
+                    <div class="proyecto__cuerpo">
+                        <p class="proyecto__tipo">Académico, evaluación de usabilidad</p>
+                        <h2 class="proyecto__titulo">Auditoría UX y calidad de Claro</h2>
+                        <dl class="proyecto__caso">
+                            <div><dt>Problema</dt><dd>Detectar fricciones de uso y accesibilidad en un portal de consulta masiva.</dd></div>
+                            <div><dt>Mi aporte</dt><dd>Evalué navegación, jerarquía visual y contenido con las 10 heurísticas de Nielsen, ISO/IEC 25010 y la herramienta WAVE.</dd></div>
+                            <div><dt>Resultado</dt><dd>Informe con hallazgos documentados y recomendaciones de mejora.</dd></div>
+                        </dl>
+                        <ul class="tecnologias" aria-label="Tecnologías y métodos">
+                            <li>ISO/IEC 25010</li>
+                            <li>Heurísticas de Nielsen</li>
+                            <li>WAVE</li>
+                        </ul>
+                        <p class="proyecto__enlaces">
+                            <a href="https://docs.google.com/document/d/1selpt3oZhjb-WzqtYML5k7cuNEuYHp4rMZRU-AV9-jI/edit?usp=sharing" target="_blank" rel="noopener" aria-label="Informe de Auditoría UX y calidad de Claro">Informe</a>
                         </p>
                     </div>
-                </div>
-                </a>
-                <a href="mobile.html" class="enlace_proyecto">
-                <div class="proyecto">
-                    <img src="../../images/logo_flutterflow.png" alt="Card_app_mobiles">
-                    <div class="overlay">
-                        <h3>Proyectos Aplicaciones Móviles</h3>
-                        <p> Diseño y desarrollo de aplicaciones móviles utilizando FlutterFlow, integrando bases de datos y sistemas de autenticación. 
-                            Enfoque en crear soluciones móviles funcionales, intuitivas y alineadas con las necesidades reales del usuario.
+                </article>
+                <article class="tarjeta caso revelar">
+                    <img class="caso__imagen" src="/images/proyectos/urban-shop.webp" alt="Diseño de la página de inicio de Urban &amp; Shop" width="1040" height="650" loading="lazy">
+                    <div class="proyecto__cuerpo">
+                        <p class="proyecto__tipo">Académico, diseño web</p>
+                        <h2 class="proyecto__titulo">Urban &amp; Shop</h2>
+                        <dl class="proyecto__caso">
+                            <div><dt>Problema</dt><dd>Llevar los valores de una marca de moda reciclable a una tienda fácil de recorrer.</dd></div>
+                            <div><dt>Mi aporte</dt><dd>Definí la arquitectura de la información, la jerarquía visual y los flujos de compra, y prototipé la interfaz en Figma.</dd></div>
+                            <div><dt>Resultado</dt><dd>Prototipo de alta fidelidad que sirvió de base para el desarrollo.</dd></div>
+                        </dl>
+                        <ul class="tecnologias" aria-label="Tecnologías y métodos">
+                            <li>Figma</li>
+                            <li>Arquitectura de información</li>
+                            <li>Alta fidelidad</li>
+                        </ul>
+                        <p class="proyecto__enlaces">
+                            <a href="https://www.figma.com/design/ODg5IOUgKJYOEpJsZ7jslb/proyectoUni-paula--Copy-?node-id=0-1&amp;t=t8XbfHRsQco8WY0p-1" target="_blank" rel="noopener" aria-label="Diseño de Urban &amp; Shop">Diseño</a>
+                            <a href="https://www.figma.com/proto/ODg5IOUgKJYOEpJsZ7jslb/proyectoUni-paula--Copy-?node-id=1-2&amp;p=f&amp;t=N3Tq0kZFMPUUP3dy-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=1%3A2" target="_blank" rel="noopener" aria-label="Prototipo de Urban &amp; Shop">Prototipo</a>
                         </p>
                     </div>
-                </div>
-                </a>
+                </article>
+                <article class="tarjeta caso revelar">
+                    <img class="caso__imagen" src="/images/proyectos/zona-fit.webp" alt="Diseño de la página de inicio de Zona Fit" width="1040" height="650" loading="lazy">
+                    <div class="proyecto__cuerpo">
+                        <p class="proyecto__tipo">Producto real, plataforma web para gimnasios</p>
+                        <h2 class="proyecto__titulo">Zona Fit</h2>
+                        <dl class="proyecto__caso">
+                            <div><dt>Problema</dt><dd>Un gimnasio debía presentar servicios, planes y beneficios para facilitar la decisión de compra.</dd></div>
+                            <div><dt>Mi aporte</dt><dd>Organicé el contenido, la jerarquía visual y la navegación para reducir pasos hasta la compra de la membresía.</dd></div>
+                            <div><dt>Resultado</dt><dd>Wireframe navegable de la plataforma web en Figma.</dd></div>
+                        </dl>
+                        <ul class="tecnologias" aria-label="Tecnologías y métodos">
+                            <li>Figma</li>
+                            <li>Wireframing</li>
+                            <li>Usabilidad</li>
+                        </ul>
+                        <p class="proyecto__enlaces">
+                            <a href="https://www.figma.com/proto/GuoxhGPdB8o1fdHlT7IO8c/Wireframing-in-Figma?node-id=108-275&amp;p=f&amp;t=eWrZdJ9MWaqCZY6f-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=108%3A275" target="_blank" rel="noopener" aria-label="Wireframe de Zona Fit">Wireframe</a>
+                        </p>
+                    </div>
+                </article>
+                <article class="tarjeta caso revelar">
+                    <img class="caso__imagen" src="/images/proyectos/afitness.webp" alt="Pantallas de la aplicación móvil AFitness" width="1040" height="650" loading="lazy">
+                    <div class="proyecto__cuerpo">
+                        <p class="proyecto__tipo">Producto real, aplicación móvil</p>
+                        <h2 class="proyecto__titulo">AFitness</h2>
+                        <dl class="proyecto__caso">
+                            <div><dt>Problema</dt><dd>Los usuarios de un gimnasio necesitaban consultar rutinas y seguir su progreso desde el celular.</dd></div>
+                            <div><dt>Mi aporte</dt><dd>Diseñé los flujos, las pantallas clave y los patrones de interacción para móvil.</dd></div>
+                            <div><dt>Resultado</dt><dd>Prototipo navegable con entrenamientos, seguimiento de progreso y asesoramiento nutricional.</dd></div>
+                        </dl>
+                        <ul class="tecnologias" aria-label="Tecnologías y métodos">
+                            <li>Figma</li>
+                            <li>Diseño móvil</li>
+                            <li>Flujos de usuario</li>
+                        </ul>
+                        <p class="proyecto__enlaces">
+                            <a href="https://www.figma.com/design/PzB9xEqchQ6Q90XVl0uXas/Untitled?node-id=0-1&amp;t=hbPkeHoruRZQGZeY-1" target="_blank" rel="noopener" aria-label="Diseño de AFitness">Diseño</a>
+                            <a href="https://www.figma.com/proto/PzB9xEqchQ6Q90XVl0uXas/Untitled?node-id=65-3&amp;p=f&amp;t=BNZVMKfly4PJ56bU-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=65%3A3" target="_blank" rel="noopener" aria-label="Prototipo de AFitness">Prototipo</a>
+                        </p>
+                    </div>
+                </article>
             </div>
-        </div>
-    </section>
-    <a href="https://wa.link/3ogqlh" class="whatsapp-btn-alerta" target="_blank">
-        <span class="pulso-rojo"></span>
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
+        </section>
 
-    <!-- Footer-->
-    <footer>
-        <a href="#sobremi" class="arriba">
-            <i class="fa-solid fa-angles-up"></i>
-        </a>
-        <div class="redes">
-            <a href="mailto:aalfonso@uniempresarial.edu.co?subject=Vimos%20tu%20portafolio%20web%20y%20me%20gustaria%20contactarte&body=Hola%2C%20Alvaro%20Andres%20Alfonso%20Rodriguez%20vimos%20tu%20portafolio%20web%2C%20nos%20llama%20la%20atencion%20y%20queremos%20contactarnos%20contigo..." target="_blank" title="Estoy aquí para colaborar. ¡Escríbeme!"><i class="fa-solid fa-envelope-circle-check"></i></a>
-            <a href="https://www.linkedin.com/in/alvaroalfonso3/" target="_blank" title="Conéctate y descubre mi trayectoria profesional"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="https://github.com/AlvaroAlfonso" target="_blank" title="Explora mis proyectos y contribuciones en código."><i class="fa-brands fa-github-alt"></i></a>
-            <a href="https://platzi.com/p/AlvaroAlfonso3/" target="_blank" title="Visita mi perfil y descubre todos mis cursos y diplomas en Platzi"><i class="fa-solid fa-laptop-code"></i></a>
+        <section class="seccion seccion--alterna" aria-labelledby="cierre-titulo">
+            <div class="contenedor cierre__fila">
+                <div>
+                    <h2 class="titulo" id="cierre-titulo">Hablemos de tu vacante o proyecto</h2>
+                    <nav class="mas-proyectos" aria-label="Otras especialidades">
+                        <ul>
+                        <li><a href="/rutas/html/fullstack.html">Full Stack</a></li>
+                        <li><a href="/rutas/html/no-code.html">No-code y low-code</a></li>
+                        <li><a href="/rutas/html/mobile.html">Aplicaciones móviles</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <a class="boton boton--principal" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ20nWgpVVpgpSfGHclygLggbTnAOsP0XhSrzp8dAimkn42NNTggeEUD0H_AV8W-cDQNy4P1tf1C?gv=true" target="_blank" rel="noopener" data-agenda>Agendar reunión</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="pie">
+        <div class="contenedor pie__fila">
+            <p><a href="/#inicio">Álvaro Alfonso</a> <span>Full Stack y UX/UI</span></p>
+            <p class="pie__aviso">Este sitio cuenta visitas sin guardar tu IP ni datos personales.</p>
+            <ul class="redes" aria-label="Perfiles y correo">
+                <li><a href="mailto:alvaroalfonsodev@gmail.com?subject=Vimos%20tu%20portafolio%20web%20y%20nos%20gustar%C3%ADa%20contactarte" aria-label="Enviar correo a Álvaro Alfonso" title="Enviar correo"><i class="fa-solid fa-envelope-circle-check" aria-hidden="true"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/alvaroalfonso3/" target="_blank" rel="me noopener" aria-label="LinkedIn de Álvaro Alfonso" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+                <li><a href="https://github.com/AlvaroAlfonso" target="_blank" rel="me noopener" aria-label="GitHub de Álvaro Alfonso" title="GitHub"><i class="fa-brands fa-github-alt" aria-hidden="true"></i></a></li>
+                <li><a href="https://platzi.com/p/AlvaroAlfonso3/" target="_blank" rel="me noopener" aria-label="Perfil de Álvaro Alfonso en Platzi" title="Platzi"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></a></li>
+            </ul>
         </div>
     </footer>
-    
-    
- <script src="/app.js"></script>
 
+    <a class="whatsapp" href="https://wa.link/3ogqlh" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Álvaro Alfonso" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+
+    <!-- AGENDA: app.js carga el calendario la primera vez que se abre -->
+    <dialog class="modal" id="modalAgenda" aria-labelledby="modal-titulo">
+        <div class="modal__caja">
+            <header class="modal__cabecera">
+                <h2 id="modal-titulo">Agenda una reunión</h2>
+                <button class="modal__cerrar" id="cerrarAgenda" type="button" aria-label="Cerrar agenda"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+            </header>
+            <div class="modal__calendario" id="marcoAgenda">
+                <p>Cargando horarios…</p>
+            </div>
+            <p class="modal__respaldo">¿No carga? <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ20nWgpVVpgpSfGHclygLggbTnAOsP0XhSrzp8dAimkn42NNTggeEUD0H_AV8W-cDQNy4P1tf1C?gv=true" target="_blank" rel="noopener">Abrir la agenda en otra pestaña</a></p>
+        </div>
+    </dialog>
+
+    <script src="/app.js"></script>
+    <script src="/visitas.js"></script>
 </body>
 </html>
