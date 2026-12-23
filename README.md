@@ -23,7 +23,7 @@ Hay más casos por especialidad: [Full Stack](https://alvaroalfonso.github.io/ru
 - **Backend y datos:** Node.js, Express, Fastify, Python, PostgreSQL, MySQL
 - **Arquitectura:** hexagonal, microservicios, multi-tenant, MVC
 - **UX/UI y calidad:** Figma, pruebas de usabilidad, heurísticas de Nielsen, ISO/IEC 25010
-- **Low-code e IA:** WordPress, Webflow, FlutterFlow, n8n, API de Gemini
+- **Low-code e IA:** WordPress, Webflow, FlutterFlow, Open Journal Systems (OJS), n8n, API de Gemini
 - **Herramientas:** Docker, Git, Scrum, Kanban
 
 ## Cómo está hecho este sitio
