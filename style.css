@@ -793,6 +793,18 @@ body {
     object-fit: contain;
 }
 
+/* Tarjeta destacada: la captura se ve completa junto al texto */
+.proyecto__imagen--destacada {
+    height: 100%;
+    aspect-ratio: auto;
+    border-right: 1px solid var(--borde);
+    border-bottom: 0;
+    border-radius: 11px 0 0 11px;
+    background: var(--fondo);
+    object-fit: contain;
+    object-position: center;
+}
+
 .proyecto__cuerpo {
     display: flex;
     flex: 1;
@@ -857,82 +869,6 @@ body {
     color: var(--acento-claro);
 }
 
-/* Diagrama del CRM, dibujado en HTML para que sea legible e indexable */
-.diagrama {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: clamp(22px, 2.6vw, 32px);
-    border-right: 1px solid var(--borde);
-    border-radius: 11px 0 0 11px;
-    background: var(--fondo);
-    text-align: center;
-}
-
-.diagrama__nodo {
-    padding: 14px;
-    border: 1px solid var(--borde-fuerte);
-    border-radius: var(--radio);
-    background: var(--superficie);
-}
-
-.diagrama__nodo--central {
-    border-color: var(--acento);
-}
-
-.diagrama__nodo strong {
-    display: block;
-    font-size: 0.9375rem;
-}
-
-.diagrama__nodo span,
-.diagrama figcaption {
-    color: var(--texto-suave);
-    font-size: 0.8125rem;
-}
-
-.diagrama__nodo ul,
-.diagrama__empresas {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 6px;
-    margin-top: 10px;
-    list-style: none;
-}
-
-.diagrama__nodo li,
-.diagrama__empresas span {
-    padding: 2px 8px;
-    border-radius: 4px;
-    background: var(--superficie-alta);
-    color: var(--texto);
-    font-family: var(--fuente-tecnica);
-    font-size: 0.75rem;
-}
-
-/* Conector vertical con su etiqueta al lado */
-.diagrama__paso {
-    position: relative;
-    padding: 9px 0 9px calc(50% + 14px);
-    color: var(--acento-claro);
-    font-family: var(--fuente-tecnica);
-    font-size: 0.75rem;
-    text-align: left;
-}
-
-.diagrama__paso::before {
-    content: "";
-    position: absolute;
-    inset: 0 auto 0 50%;
-    width: 1px;
-    background: var(--acento);
-}
-
-.diagrama figcaption {
-    margin-top: 16px;
-}
-
 .mas-proyectos {
     display: flex;
     flex-wrap: wrap;
@@ -964,7 +900,8 @@ body {
     .proyectos,
     .proyecto--destacado { grid-template-columns: minmax(0, 1fr); }
 
-    .diagrama {
+    .proyecto__imagen--destacada {
+        height: auto;
         border-right: 0;
         border-bottom: 1px solid var(--borde);
         border-radius: 11px 11px 0 0;
@@ -1321,10 +1258,6 @@ html:has(.modal[open]) {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
 }
 
-.caso .diagrama {
-    border-right: 1px solid var(--borde);
-}
-
 .caso__imagen {
     display: block;
     align-self: start;
@@ -1356,8 +1289,6 @@ html:has(.modal[open]) {
 
 @media (max-width: 860px) {
     .caso { grid-template-columns: minmax(0, 1fr); }
-
-    .caso .diagrama { border-right: 0; }
 
     .caso__imagen {
         width: calc(100% - 32px);

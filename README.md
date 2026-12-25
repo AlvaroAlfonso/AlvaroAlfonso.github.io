@@ -8,7 +8,7 @@ Soy desarrollador Full Stack y diseñador UX/UI en Bogotá, Colombia. Diseño y 
 
 | Proyecto | Qué es | Tecnologías | Enlaces |
 |---|---|---|---|
-| **CRM multi-tenant** | Sistema para varias empresas, con los datos de cada una separados. Prácticas en Active Process | Angular, TypeScript, Fastify, PostgreSQL | [Repositorio](https://github.com/AlvaroAlfonso/tenant_practicas) |
+| **CRM multi-tenant** | Sistema para varias empresas, con los datos de cada una separados. Prácticas en Active Process | Angular, TypeScript, Fastify, PostgreSQL | [Demo](https://tenantpracticas.netlify.app/login) · [Repositorio](https://github.com/AlvaroAlfonso/tenant_practicas) |
 | **PSP-AES** | Sitio corporativo del sector educativo | WordPress, Elementor | [Sitio](https://psp-aes.com/) |
 | **Urban & Shop** | E-commerce académico con pago en modo de pruebas | HTML, CSS, JavaScript, API de Mercado Pago | [Demo](https://proyect-urbanshop.netlify.app/) |
 | **MindBridge** | Agente de IA para una primera orientación emocional | JavaScript, API de Gemini | [Demo](https://proyect-mindbringe.netlify.app/) |

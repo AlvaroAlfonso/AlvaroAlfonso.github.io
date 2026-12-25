@@ -432,32 +432,13 @@
 
             <div class="proyectos">
                 <article class="tarjeta proyecto proyecto--destacado revelar">
-                    <figure class="diagrama" aria-labelledby="diagrama-pie">
-                        <div class="diagrama__nodo">
-                            <strong>Angular</strong>
-                            <span>Acceso, clientes y panel</span>
-                        </div>
-                        <p class="diagrama__paso">Token JWT</p>
-                        <div class="diagrama__nodo diagrama__nodo--central">
-                            <strong>API Fastify</strong>
-                            <span>Dominio, aplicación e infraestructura</span>
-                            <ul>
-                                <li>auth</li><li>tenant</li><li>customer</li><li>deal</li><li>activity</li><li>task</li><li>dashboard</li>
-                            </ul>
-                        </div>
-                        <p class="diagrama__paso">WHERE tenant_id = $1</p>
-                        <div class="diagrama__nodo">
-                            <strong>PostgreSQL</strong>
-                            <div class="diagrama__empresas"><span>Empresa A</span><span>Empresa B</span><span>Empresa C</span></div>
-                        </div>
-                        <figcaption id="diagrama-pie">Arquitectura del CRM: una sola aplicación, datos aislados por empresa.</figcaption>
-                    </figure>
+                    <img class="proyecto__imagen proyecto__imagen--destacada" src="/images/proyectos/crm-multi-tenant.webp" alt="Panel del CRM multi-tenant en dos empresas ficticias, Andina Muebles y Caribe Logística: cada una ve solo sus propios clientes" width="1200" height="1018" loading="lazy">
                     <div class="proyecto__cuerpo">
                         <p class="proyecto__tipo">Prácticas en Active Process, Full Stack</p>
                         <h3 class="proyecto__titulo">CRM multi-tenant</h3>
                         <dl class="proyecto__caso">
                             <div><dt>Problema</dt><dd>Varias empresas deben usar el mismo sistema sin ver los datos de las demás.</dd></div>
-                            <div><dt>Solución</dt><dd>API con arquitectura hexagonal y acceso con JWT, donde cada consulta de negocio se filtra por empresa. Incluye clientes, negocios, tareas y panel de métricas.</dd></div>
+                            <div><dt>Solución</dt><dd>API con arquitectura hexagonal y acceso con JWT, donde cada consulta de negocio se filtra por empresa. Incluye clientes, negocios, tareas y panel de métricas. La demo muestra los clientes de dos empresas ficticias.</dd></div>
                         </dl>
                         <ul class="tecnologias" aria-label="Tecnologías y normas">
                             <li>Angular</li>
@@ -467,6 +448,7 @@
                             <li>Tailwind CSS</li>
                         </ul>
                         <p class="proyecto__enlaces">
+                            <a href="https://tenantpracticas.netlify.app/login" target="_blank" rel="noopener" aria-label="Demo de CRM multi-tenant">Demo</a>
                             <a href="https://github.com/AlvaroAlfonso/tenant_practicas" target="_blank" rel="noopener" aria-label="Repositorio de CRM multi-tenant">Repositorio</a>
                         </p>
                     </div>
